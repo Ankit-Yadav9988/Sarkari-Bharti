@@ -4,12 +4,12 @@
     "https://sarkariresult.com.cm/latest-jobs/": {
       "etag": null,
       "lastModified": "Mon, 28 Sep 2026 10:34:38 GMT",
-      "checkedAt": "2026-11-29T21:29:08.155Z"
+      "checkedAt": "2026-11-30T10:41:56.399Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=50&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": {
-      "etag": "W/\"194d-51Jd6hhgIS9P7iKOyBv+0+IIzX4\"",
+      "etag": "W/\"192f-VsNls5nihooSQncVk8x89wMd2Nw\"",
       "lastModified": null,
-      "checkedAt": "2026-11-29T21:29:11.173Z"
+      "checkedAt": "2026-11-30T10:41:59.388Z"
     },
     "https://uppsc.up.nic.in/": {
       "etag": null,
@@ -18,13 +18,13 @@
     },
     "https://bpsc.bihar.gov.in/advertisement/": {
       "etag": "\"e628546a28112f0f282047fce49fe858\"",
-      "lastModified": "Sun, 29 Nov 2026 21:30:03 GMT",
-      "checkedAt": "2026-11-29T21:30:03.815Z"
+      "lastModified": "Mon, 30 Nov 2026 10:42:51 GMT",
+      "checkedAt": "2026-11-30T10:42:52.048Z"
     },
     "https://upsc.gov.in/recruitment/recruitment-advertisement": {
-      "etag": "\"rfsmzk0ds01fvb\"",
+      "etag": "\"8zq2v50xxw1fqm\"",
       "lastModified": null,
-      "checkedAt": "2026-11-29T21:29:54.321Z"
+      "checkedAt": "2026-11-30T10:42:42.485Z"
     }
   },
   "notices": {
@@ -590,10 +590,10 @@
       "type": "RESULT",
       "title": "Marksheet",
       "source": "bpsc",
-      "seenAt": "2026-11-29T21:31:18.990Z",
+      "seenAt": "2026-11-30T10:44:07.505Z",
       "firstEmittedOn": "2026-11-16",
-      "lastEmittedOn": "2026-11-29",
-      "emitCount": 26
+      "lastEmittedOn": "2026-11-30",
+      "emitCount": 27
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdq1b9+dbHbD9+": {
       "type": "RESULT",
@@ -689,59 +689,59 @@
   "sources": {
     "sarkariresult": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-11-29",
+      "lastOkOn": "2026-11-30",
       "firstFailedOn": null,
       "lastError": null
     },
     "ssc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-11-29",
+      "lastOkOn": "2026-11-30",
       "firstFailedOn": null,
       "lastError": null
     },
     "rrb": {
-      "consecutiveFailures": 126,
+      "consecutiveFailures": 127,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://rrbcdg.gov.in/robots.txt: Connect Timeout Error (attempted address: rrbcdg.gov.in:443, timeout: 10000ms)"
     },
     "upsc": {
-      "consecutiveFailures": 126,
+      "consecutiveFailures": 127,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "HTTP 404 for https://upsc.gov.in/recruitment/recruitment-advertisement"
     },
     "uppsc": {
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "lastOkOn": "2026-11-28",
       "firstFailedOn": "2026-11-29",
       "lastError": "fetch failed for https://uppsc.up.nic.in/robots.txt: certificate has expired"
     },
     "bpsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-11-29",
+      "lastOkOn": "2026-11-30",
       "firstFailedOn": null,
       "lastError": null
     },
     "rpsc": {
-      "consecutiveFailures": 126,
+      "consecutiveFailures": 127,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://rpsc.rajasthan.gov.in/robots.txt: fetch failed"
     },
     "mppsc": {
-      "consecutiveFailures": 126,
+      "consecutiveFailures": 127,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://mppsc.mp.gov.in/robots.txt: Connect Timeout Error (attempted address: mppsc.mp.gov.in:443, timeout: 10000ms)"
     },
     "ukpsc": {
-      "consecutiveFailures": 126,
+      "consecutiveFailures": 127,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://psc.uk.gov.in/robots.txt: Connect Timeout Error (attempted address: psc.uk.gov.in:443, timeout: 10000ms)"
     }
   },
   "zeroCandidateDays": 0,
-  "updatedAt": "2026-11-29T21:31:18.991Z"
+  "updatedAt": "2026-11-30T10:44:07.505Z"
 }
