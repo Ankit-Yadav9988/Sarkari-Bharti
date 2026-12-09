@@ -4,27 +4,27 @@
     "https://sarkariresult.com.cm/latest-jobs/": {
       "etag": null,
       "lastModified": "Mon, 28 Sep 2026 10:34:38 GMT",
-      "checkedAt": "2026-12-08T03:14:34.170Z"
+      "checkedAt": "2026-12-09T00:24:22.208Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=50&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": {
       "etag": "W/\"193a-BBPSQ1vUX7TfF7mVrNdAZc+yBD8\"",
       "lastModified": null,
-      "checkedAt": "2026-12-08T03:14:36.462Z"
+      "checkedAt": "2026-12-09T00:24:25.364Z"
     },
     "https://uppsc.up.nic.in/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-08T03:15:23.102Z"
+      "checkedAt": "2026-12-09T00:25:11.969Z"
     },
     "https://bpsc.bihar.gov.in/advertisement/": {
-      "etag": "\"fdb553e97bdbdcbfea73a4dc3af35b72\"",
-      "lastModified": "Tue, 08 Dec 2026 03:15:26 GMT",
-      "checkedAt": "2026-12-08T03:15:27.021Z"
+      "etag": "\"e8fcaebeabf25c1c48e861e8bdefbc0e\"",
+      "lastModified": "Wed, 09 Dec 2026 00:25:16 GMT",
+      "checkedAt": "2026-12-09T00:25:17.097Z"
     },
     "https://upsc.gov.in/recruitment/recruitment-advertisement": {
-      "etag": "\"85wh1a9q4a1fa2\"",
+      "etag": "\"ec5bs03d4r1j99\"",
       "lastModified": null,
-      "checkedAt": "2026-12-08T03:15:20.780Z"
+      "checkedAt": "2026-12-09T00:25:09.483Z"
     }
   },
   "notices": {
@@ -590,10 +590,10 @@
       "type": "RESULT",
       "title": "Marksheet",
       "source": "bpsc",
-      "seenAt": "2026-12-08T03:16:42.727Z",
+      "seenAt": "2026-12-09T00:26:34.633Z",
       "firstEmittedOn": "2026-11-16",
-      "lastEmittedOn": "2026-12-08",
-      "emitCount": 38
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 39
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdq1b9+dbHbD9+": {
       "type": "RESULT",
@@ -608,10 +608,10 @@
       "type": "RESULT",
       "title": "Medical Education Department U.P. (Allopathy)/A",
       "source": "uppsc",
-      "seenAt": "2026-12-08T03:16:42.727Z",
+      "seenAt": "2026-12-09T00:26:34.633Z",
       "firstEmittedOn": "2026-11-20",
-      "lastEmittedOn": "2026-12-08",
-      "emitCount": 28
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 29
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rhool75tMDUI": {
       "type": "RESULT",
@@ -626,37 +626,37 @@
       "type": "RESULT",
       "title": "List of Selected Candidates in Medical Education Departm",
       "source": "uppsc",
-      "seenAt": "2026-12-08T03:16:42.727Z",
+      "seenAt": "2026-12-09T00:26:34.633Z",
       "firstEmittedOn": "2026-11-26",
-      "lastEmittedOn": "2026-12-08",
-      "emitCount": 16
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 17
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RtDGhuRgiyAL": {
       "type": "RESULT",
       "title": "Advt. No:-D-5/E-1/2025, Planning Department Uttar Pradesh / Joint Director (Evaluation), S-02/06",
       "source": "uppsc",
-      "seenAt": "2026-12-08T03:16:42.727Z",
+      "seenAt": "2026-12-09T00:26:34.633Z",
       "firstEmittedOn": "2026-11-26",
-      "lastEmittedOn": "2026-12-08",
-      "emitCount": 16
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 17
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rl+QyhCPiGTx": {
       "type": "RESULT",
       "title": "Advt. No:-D-1/E-1/2026, Medical Education Department U.P. (Allopathy) / Assistant Professor Tuberculosis and Respiratory Medicine /Pulmonar",
       "source": "uppsc",
-      "seenAt": "2026-12-08T03:16:42.727Z",
+      "seenAt": "2026-12-09T00:26:34.633Z",
       "firstEmittedOn": "2026-11-26",
-      "lastEmittedOn": "2026-12-08",
-      "emitCount": 16
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 17
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RiaMqghqkqTy": {
       "type": "RESULT",
       "title": "Advt. No:-D-1/E-1/2026, Medical Education Department U.P. (Allopathy) / Professor Anesthesiology, S-08/31",
       "source": "uppsc",
-      "seenAt": "2026-12-08T03:16:42.727Z",
+      "seenAt": "2026-12-09T00:26:34.633Z",
       "firstEmittedOn": "2026-11-26",
-      "lastEmittedOn": "2026-12-08",
-      "emitCount": 16
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 17
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RsdXEkJcxzNO": {
       "type": "RESULT",
@@ -680,68 +680,104 @@
       "type": "RESULT",
       "title": "Advt. No:-D-1/E-1/2026, Medical Education Department U.P. (Allopathy) / Professor Anesthesiology, S-08/05",
       "source": "uppsc",
-      "seenAt": "2026-12-08T03:16:42.727Z",
+      "seenAt": "2026-12-09T00:26:34.633Z",
       "firstEmittedOn": "2026-11-27",
-      "lastEmittedOn": "2026-12-08",
-      "emitCount": 14
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 15
+    },
+    "https://upsc.gov.in/recruitment-tests/result-details/": {
+      "type": "RESULT",
+      "title": "Result Details",
+      "source": "upsc",
+      "seenAt": "2026-12-09T00:26:34.633Z",
+      "firstEmittedOn": "2026-12-09",
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 1
+    },
+    "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdU6CwtSiK9FV": {
+      "type": "ADMIT_CARD",
+      "title": "Notice Regarding District Information Slip / Admit Card for Chikitsa Adhikari (Unani) (Screening) Exam- 2025",
+      "source": "uppsc",
+      "seenAt": "2026-12-09T00:26:34.633Z",
+      "firstEmittedOn": "2026-12-09",
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 1
+    },
+    "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rk8wikTKYNC3": {
+      "type": "ADMIT_CARD",
+      "title": "Notice Regarding District Information Slip / Admit Card for Assistant Architect (Public Works Department)(Screening) Exam- 2024",
+      "source": "uppsc",
+      "seenAt": "2026-12-09T00:26:34.633Z",
+      "firstEmittedOn": "2026-12-09",
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 1
+    },
+    "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RofQbbMEYPWR": {
+      "type": "ADMIT_CARD",
+      "title": "Notice Regarding District Information Slip / Admit Card for Inspector of Drugs (Screening) Exam- 2025",
+      "source": "uppsc",
+      "seenAt": "2026-12-09T00:26:34.633Z",
+      "firstEmittedOn": "2026-12-09",
+      "lastEmittedOn": "2026-12-09",
+      "emitCount": 1
     }
   },
   "sources": {
     "sarkariresult": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-08",
+      "lastOkOn": "2026-12-09",
       "firstFailedOn": null,
       "lastError": null
     },
     "ssc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-08",
+      "lastOkOn": "2026-12-09",
       "firstFailedOn": null,
       "lastError": null
     },
     "rrb": {
-      "consecutiveFailures": 138,
+      "consecutiveFailures": 139,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://rrbcdg.gov.in/robots.txt: Connect Timeout Error (attempted address: rrbcdg.gov.in:443, timeout: 10000ms)"
     },
     "upsc": {
-      "consecutiveFailures": 138,
-      "lastOkOn": null,
-      "firstFailedOn": "2026-09-28",
-      "lastError": "HTTP 404 for https://upsc.gov.in/recruitment/recruitment-advertisement"
+      "consecutiveFailures": 0,
+      "lastOkOn": "2026-12-09",
+      "firstFailedOn": null,
+      "lastError": null
     },
     "uppsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-08",
+      "lastOkOn": "2026-12-09",
       "firstFailedOn": null,
       "lastError": null
     },
     "bpsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-08",
+      "lastOkOn": "2026-12-09",
       "firstFailedOn": null,
       "lastError": null
     },
     "rpsc": {
-      "consecutiveFailures": 138,
+      "consecutiveFailures": 139,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://rpsc.rajasthan.gov.in/robots.txt: fetch failed"
     },
     "mppsc": {
-      "consecutiveFailures": 138,
+      "consecutiveFailures": 139,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://mppsc.mp.gov.in/robots.txt: Connect Timeout Error (attempted address: mppsc.mp.gov.in:443, timeout: 10000ms)"
     },
     "ukpsc": {
-      "consecutiveFailures": 138,
+      "consecutiveFailures": 139,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://psc.uk.gov.in/robots.txt: Connect Timeout Error (attempted address: psc.uk.gov.in:443, timeout: 10000ms)"
     }
   },
   "zeroCandidateDays": 0,
-  "updatedAt": "2026-12-08T03:16:42.727Z"
+  "updatedAt": "2026-12-09T00:26:34.633Z"
 }
