@@ -2,9 +2,9 @@
   "version": 1,
   "requests": {
     "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=50&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": {
-      "etag": "W/\"193a-BBPSQ1vUX7TfF7mVrNdAZc+yBD8\"",
+      "etag": "W/\"194d-zoz/dbBdcVtJ3ns+PiFMWN2l7P4\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T11:53:17.759Z"
+      "checkedAt": "2026-12-10T14:46:27.845Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice_16092026.pdf": {
       "etag": null,
@@ -39,12 +39,12 @@
     "https://uppsc.up.nic.in/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T11:54:04.299Z"
+      "checkedAt": "2026-12-10T14:47:15.715Z"
     },
     "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:08:00.381Z"
+      "checkedAt": "2026-12-10T14:50:27.523Z"
     },
     "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO": {
       "etag": null,
@@ -359,7 +359,7 @@
     "https://sarkariresult.com.cm/latest-jobs/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 04:31:41 GMT",
-      "checkedAt": "2026-12-09T11:53:14.976Z"
+      "checkedAt": "2026-12-10T14:46:24.918Z"
     },
     "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/": {
       "etag": null,
@@ -1907,9 +1907,9 @@
       "checkedAt": "2026-11-27T09:12:33.074Z"
     },
     "https://bpsc.bihar.gov.in/advertisement/": {
-      "etag": "\"e8fcaebeabf25c1c48e861e8bdefbc0e\"",
-      "lastModified": "Wed, 09 Dec 2026 11:54:08 GMT",
-      "checkedAt": "2026-12-09T11:54:08.178Z"
+      "etag": "\"6a19f4c7a6e6b0c31a9d55e17d950b01\"",
+      "lastModified": "Thu, 10 Dec 2026 14:47:19 GMT",
+      "checkedAt": "2026-12-10T14:47:19.656Z"
     },
     "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf": {
       "etag": "\"6af6f7fb-57985\"",
@@ -1927,19 +1927,19 @@
       "checkedAt": "2026-12-09T11:58:16.019Z"
     },
     "https://bpsc.bihar.gov.in/hi/advertisement-2/": {
-      "etag": "\"21ae5c8297cd8788a573798f19a401aa\"",
-      "lastModified": "Wed, 09 Dec 2026 12:08:02 GMT",
-      "checkedAt": "2026-12-09T12:08:02.298Z"
+      "etag": "\"a893d932e486374ad94a52f3a7683531\"",
+      "lastModified": "Thu, 10 Dec 2026 14:50:29 GMT",
+      "checkedAt": "2026-12-10T14:50:29.216Z"
     },
     "https://bpsc.bihar.gov.in/tender-notices/": {
-      "etag": "\"ad567b67e84def373e2c87902761390a\"",
-      "lastModified": "Wed, 09 Dec 2026 12:08:03 GMT",
-      "checkedAt": "2026-12-09T12:08:03.313Z"
+      "etag": "\"bc18c5a14191708113d2b037ba5fa43b\"",
+      "lastModified": "Thu, 10 Dec 2026 14:50:30 GMT",
+      "checkedAt": "2026-12-10T14:50:30.412Z"
     },
     "https://bpsc.bihar.gov.in/advertisement/$%7Bfile.url%7D": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:08:06.839Z"
+      "checkedAt": "2026-12-10T14:50:36.241Z"
     },
     "https://sarkariresult.com.cm/uksssc-police-constable-2026/": {
       "etag": null,
@@ -1997,9 +1997,9 @@
       "checkedAt": "2026-12-09T12:06:20.842Z"
     },
     "https://upsc.gov.in/recruitment/recruitment-advertisement": {
-      "etag": "\"11zqyp1l2g31j9v\"",
+      "etag": "\"aqat249x191jbi\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T11:54:01.082Z"
+      "checkedAt": "2026-12-10T14:47:13.371Z"
     },
     "https://sarkariresult.com.cm/uppsc-civil-judge-pcs-j-2026/": {
       "etag": null,
@@ -2029,7 +2029,7 @@
     "https://ssc.gov.in/api/general-website/portal/notice_23112026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:18.843Z"
+      "checkedAt": "2026-12-10T14:48:48.418Z"
     },
     "https://sarkariresult.com.cm/upsc-cds-i-2027/": {
       "etag": null,
@@ -2079,7 +2079,7 @@
     "https://ssc.gov.in/api/general-website/portal/Important%20notice%20GD%20Constable%202026_25112026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:16.843Z"
+      "checkedAt": "2026-12-10T14:48:46.416Z"
     },
     "https://sarkariresult.com.cm/bpsc-aedo-nov26/": {
       "etag": null,
@@ -2114,7 +2114,7 @@
     "https://ssc.gov.in/api/general-website/portal/Notice_for_re-exam_SICPO_2026_27112026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:12.845Z"
+      "checkedAt": "2026-12-10T14:48:42.417Z"
     },
     "https://sarkariresult.com.cm/bihar-shsb-cho-recruitment-2024/": {
       "etag": null,
@@ -2124,7 +2124,7 @@
     "https://ssc.gov.in/api/general-website/portal/vacancy_27112026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:14.848Z"
+      "checkedAt": "2026-12-10T14:48:44.417Z"
     },
     "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/": {
       "etag": null,
@@ -2189,7 +2189,7 @@
     "https://ssc.gov.in/api/general-website/portal/notice_02122026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:10.837Z"
+      "checkedAt": "2026-12-10T14:48:40.413Z"
     },
     "https://sarkariresult.com.cm/ccl-apprentice-2026/": {
       "etag": null,
@@ -2224,12 +2224,12 @@
     "https://ssc.gov.in/api/general-website/portal/Corrigendum_English_04122026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:07.660Z"
+      "checkedAt": "2026-12-10T14:48:37.253Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice_03122026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:08.829Z"
+      "checkedAt": "2026-12-10T14:48:38.417Z"
     },
     "https://sarkariresult.com.cm/iocl-panipath-refinary-apprentice-2026/": {
       "etag": null,
@@ -2247,124 +2247,124 @@
       "checkedAt": "2026-12-09T11:56:00.530Z"
     },
     "https://upsc.gov.in/advertisements/": {
-      "etag": "\"qw7e3al0lt1j9v\"",
+      "etag": "\"10u32a5nmo31j99\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:25.468Z"
+      "checkedAt": "2026-12-10T14:48:52.885Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/applicants-list/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:30.294Z"
+      "checkedAt": "2026-12-10T14:48:56.911Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/notices/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:33.737Z"
+      "checkedAt": "2026-12-10T14:49:00.855Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/corrigendum/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:37.264Z"
+      "checkedAt": "2026-12-10T14:49:05.410Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/scrutiny/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:41.126Z"
+      "checkedAt": "2026-12-10T14:49:09.147Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/interview-schedules/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:47.046Z"
+      "checkedAt": "2026-12-10T14:49:13.447Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/results/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:50.426Z"
+      "checkedAt": "2026-12-10T14:49:16.883Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list/": {
-      "etag": "\"v6zy03eiei39pr\"",
+      "etag": "\"vk1w20d3dj3bny\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:53.658Z"
+      "checkedAt": "2026-12-10T14:49:20.897Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/notices/": {
-      "etag": "\"yreck0ecvl1ml3\"",
+      "etag": "\"17a7bejaopi1mlp\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:06:57.668Z"
+      "checkedAt": "2026-12-10T14:49:24.854Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/corrigendum/": {
-      "etag": "\"ceij2exwhv1i45\"",
+      "etag": "\"n73uuiia571i45\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:01.696Z"
+      "checkedAt": "2026-12-10T14:49:28.844Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny/": {
-      "etag": "\"13fpwhlg0rj3kjm\"",
+      "etag": "\"r2bgt3ycpx3n0n\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:05.757Z"
+      "checkedAt": "2026-12-10T14:49:32.889Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/interview-schedules/": {
-      "etag": "\"v7wn5vhihx1l0n\"",
+      "etag": "\"jc4llxvski1k28\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:09.679Z"
+      "checkedAt": "2026-12-10T14:49:37.456Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:13.642Z"
+      "checkedAt": "2026-12-10T14:49:40.859Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:18.685Z"
+      "checkedAt": "2026-12-10T14:49:44.881Z"
     },
     "https://upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/": {
-      "etag": "\"w7znybbsr61i5b\"",
+      "etag": "\"ul8hwhtkqg1i4c\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:21.756Z"
+      "checkedAt": "2026-12-10T14:49:48.834Z"
     },
     "https://upsc.gov.in/recruitment-tests/notice/": {
-      "etag": "\"nuyqwjfzqf2cug\"",
+      "etag": "\"cf8rh51nvm2cuy\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:25.786Z"
+      "checkedAt": "2026-12-10T14:49:52.834Z"
     },
     "https://upsc.gov.in/recruitment-tests/results/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:30.000Z"
+      "checkedAt": "2026-12-10T14:49:56.846Z"
     },
     "https://upsc.gov.in/recruitment-tests/cut-off-marks/": {
-      "etag": "\"nmig0iwfe41i6g\"",
+      "etag": "\"3zopolaxyi1i6g\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:33.596Z"
+      "checkedAt": "2026-12-10T14:50:01.444Z"
     },
     "https://upsc.gov.in/recruitment-tests/result-details/": {
-      "etag": "\"hkqlx19qie1j1z\"",
+      "etag": "\"8a3ox6frat1j2l\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:37.609Z"
+      "checkedAt": "2026-12-10T14:50:04.837Z"
     },
     "https://upsc.gov.in/recruitment-tests/answer-keys/": {
-      "etag": "\"ycdxugvsho1i6i\"",
+      "etag": "\"2sj0kyf2s1i6i\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:41.624Z"
+      "checkedAt": "2026-12-10T14:50:08.845Z"
     },
     "https://upsc.gov.in/recruitment-tests/question-papers/": {
-      "etag": "\"b1x0w8z3ex3i58\"",
+      "etag": "\"15egxvw3wm217e\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:45.753Z"
+      "checkedAt": "2026-12-10T14:50:12.864Z"
     },
     "https://upsc.gov.in/recruitment-tests/provisional-answer-key/": {
-      "etag": "\"15nfza6vue51hyu\"",
+      "etag": "\"69teg4r6u71hyu\"",
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:49.639Z"
+      "checkedAt": "2026-12-10T14:50:16.798Z"
     },
     "https://upsc.gov.in/recruitment-representation-on-question-papers/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:55.062Z"
+      "checkedAt": "2026-12-10T14:50:21.397Z"
     },
     "https://upsc.gov.in/archived-advertisements/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-09T12:07:57.727Z"
+      "checkedAt": "2026-12-10T14:50:24.879Z"
     },
     "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf": {
       "etag": "\"37ea8b-661dcb66f3f19\"",
@@ -2397,10 +2397,10 @@
       "source": "uppsc"
     },
     "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx": {
-      "hash": "8097f0018926c108c0c27e629b0606506c743b6439b5adcfc6ce262910c828e6",
+      "hash": "603fa5638e9f612fd4c98bf67356364ead0c1c7295443020b395ae8bf5736a2c",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:08:00.903Z",
+      "seenAt": "2026-12-10T14:50:28.076Z",
       "source": "uppsc",
       "row": {
         "postName": null,
@@ -2505,8 +2505,8 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-10-29",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 38
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 39
     },
     "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO": {
       "hash": "73a0c5ce3ebf76bc2733519c7a0104cb1944ab471a6202cbb5f53a464fd2ce4a",
@@ -25955,10 +25955,10 @@
       "emitCount": 22
     },
     "https://bpsc.bihar.gov.in/hi/advertisement-2/": {
-      "hash": "bf23f20dbb9549ee01349bab13af53ebbdf1f340134795c6253031aade92bf7f",
+      "hash": "7fb37b3debb061a2426d53f241074ae130d3354ca93e71038e01d9e3cee48c5a",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:08:02.792Z",
+      "seenAt": "2026-12-10T14:50:29.499Z",
       "source": "bpsc",
       "row": {
         "postName": "हिन्दी",
@@ -26060,14 +26060,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-11-17",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 22
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 23
     },
     "https://bpsc.bihar.gov.in/tender-notices/": {
-      "hash": "30820020203910e6201495f93fa6a08a137791475bc45d79a3616205793885ba",
+      "hash": "5e6f8f0118d2b05d915d9eeacaf10962e8d4945d37a3b672ad6af49213c061c8",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:08:03.568Z",
+      "seenAt": "2026-12-10T14:50:30.695Z",
       "source": "bpsc",
       "row": {
         "postName": "Tenders Notices",
@@ -26169,8 +26169,8 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-11-17",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 22
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 23
     },
     "https://sarkariresult.com.cm/uksssc-police-constable-2026/": {
       "hash": "e7003fb8d2191f13e8284119a7d7659d82929d64642c7479ecee1032889f2081",
@@ -30345,10 +30345,10 @@
       "emitCount": 2
     },
     "https://upsc.gov.in/advertisements/": {
-      "hash": "febb9c0960782cf85c6c7d2115cf95248f8f0ac8f398baef027f6fbb8e78eff0",
+      "hash": "f79a5b1e332969cb69905f2c526bf49e21874e57efeb6a1affe4ce45b59c5f45",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:25.473Z",
+      "seenAt": "2026-12-10T14:48:52.897Z",
       "source": "upsc",
       "row": {
         "postName": "Advertisements",
@@ -30451,14 +30451,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/applicants-list/": {
-      "hash": "47c08378167495be92ce51346feb8ba27bd3d6fbf8992fea97dee6c421d4a634",
+      "hash": "bd3b9caa54440c652deab64dd521f1e0d141407760d7b8a84d853526d64aa828",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:30.300Z",
+      "seenAt": "2026-12-10T14:48:56.918Z",
       "source": "upsc",
       "row": {
         "postName": "Applicants' List",
@@ -30561,14 +30561,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/notices/": {
-      "hash": "7a136523f38c4399293726a1b67a4db500f8a2b1513a5217f844bd3ce9adc1d1",
+      "hash": "2930d3e5a84157bd69ebc7d87e5b6e5c9151859c03fc583149cff2b8f82d8bc5",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:33.742Z",
+      "seenAt": "2026-12-10T14:49:00.861Z",
       "source": "upsc",
       "row": {
         "postName": "Notices",
@@ -30671,14 +30671,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/corrigendum/": {
-      "hash": "92394cfc71358fc6ad0720aab00e861706ea2701d51b79750adf7aa80081a27c",
+      "hash": "9941b4daad7b82e0524cd376e3f91626e91803a97a6e41944fc2fc3f56aba753",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:37.269Z",
+      "seenAt": "2026-12-10T14:49:05.418Z",
       "source": "upsc",
       "row": {
         "postName": "Corrigendum",
@@ -30781,14 +30781,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/scrutiny/": {
-      "hash": "65332c96bd23842c44d9dbdfbe6fbb77101e5ffd16779bed18ce1ef069a7a4db",
+      "hash": "384ea748361f8dab9c1bd5b87b8697ef1b844c0033747f3a55fa9305cee3dd55",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:41.131Z",
+      "seenAt": "2026-12-10T14:49:09.154Z",
       "source": "upsc",
       "row": {
         "postName": "Scrutiny",
@@ -30891,14 +30891,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/interview-schedules/": {
-      "hash": "31a559c592129c9283e03b3c8b83aa21b9f192766b64093c47047a7496ce40b7",
+      "hash": "746baa28b99cdc046a2f121d3d8f4c144d7ee965d527b36780578406d7903a0b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:47.052Z",
+      "seenAt": "2026-12-10T14:49:13.453Z",
       "source": "upsc",
       "row": {
         "postName": "Interview Schedules",
@@ -31001,14 +31001,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/results/": {
-      "hash": "c26fc6f97d4dae745bc6c4a404e267ad3ebe882145a65cc78e2a6d1ec0f6f46b",
+      "hash": "74acbf1266e78d1ff70411aa611ce15c280f7c00c8da18affbc571d59cb6cd7b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:50.431Z",
+      "seenAt": "2026-12-10T14:49:16.889Z",
       "source": "upsc",
       "row": {
         "postName": "Results",
@@ -31111,14 +31111,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list/": {
-      "hash": "c2cdc60a183bfd30cfa3802fd36b730c90aa4b8f5576b6b574fd44e2146913b3",
+      "hash": "b9a4910b6168a6b184956f0e15e08019ce13b61caa3fd7664c3c23bc8ed2c52b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:53.664Z",
+      "seenAt": "2026-12-10T14:49:20.904Z",
       "source": "upsc",
       "row": {
         "postName": "Applicants' List",
@@ -31223,10 +31223,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/notices/": {
-      "hash": "effee3e1ad37505ae9c308d02b7bc953ae2e0c7a2c489b968e97a733c7214486",
+      "hash": "47a547ce0d142a7d5d1023cd14bf0b67900795e90224f882a083083d242642a5",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:06:57.674Z",
+      "seenAt": "2026-12-10T14:49:24.861Z",
       "source": "upsc",
       "row": {
         "postName": "Notices",
@@ -31331,10 +31331,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/corrigendum/": {
-      "hash": "48c5a354692b4d3b777aa67d037430e8e4a69e8c1b3cd2d314c1231953dfd3e5",
+      "hash": "a05afaf132d9aa7d19b7c2d017c853d3d68bb4fa5b790782c54c909fd74ba5fd",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:01.701Z",
+      "seenAt": "2026-12-10T14:49:28.849Z",
       "source": "upsc",
       "row": {
         "postName": "Corrigendum",
@@ -31438,10 +31438,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny/": {
-      "hash": "4597b657fbda9477ace097ec79fdd330927d4f5bce310eb0db845f2784f2dffe",
+      "hash": "a2bb854637f4d6527b91395cdd9fa105999cbc13afd9f458780c19d3004437cf",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:05.763Z",
+      "seenAt": "2026-12-10T14:49:32.897Z",
       "source": "upsc",
       "row": {
         "postName": "Scrutiny",
@@ -31546,10 +31546,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/interview-schedules/": {
-      "hash": "0af9b49d003abb17f91ad02ee1528621c8e6a6597d366bd9199b32253ee7406a",
+      "hash": "affdfb810e752483c4fee8907089ea95721ed4a0dd5bc2cececbda023fd64527",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:09.684Z",
+      "seenAt": "2026-12-10T14:49:37.463Z",
       "source": "upsc",
       "row": {
         "postName": "Interview Schedules",
@@ -31575,6 +31575,114 @@
       "fields": {
         "postName": {
           "value": "Interview Schedules",
+          "confidence": "high"
+        },
+        "advertisementNo": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no advertisement number label found"
+        },
+        "totalPosts": {
+          "value": null,
+          "confidence": "low",
+          "withheld": 6,
+          "reason": "withheld \"6\" — counted from an unlabelled \"N posts\" phrase, with nothing naming it a total"
+        },
+        "applicationStartDate": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled, in-range date found"
+        },
+        "lastDate": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled, in-range date found"
+        },
+        "admitCardDate": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled, in-range date found"
+        },
+        "examDate": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled, in-range date found"
+        },
+        "resultDate": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled, in-range date found"
+        },
+        "ageMin": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled age range found"
+        },
+        "ageMax": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled age range found"
+        },
+        "eligibility": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no clearly labelled section found"
+        },
+        "selectionProcess": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no clearly labelled section found"
+        },
+        "officialApplyLink": {
+          "value": "https://upsconline.nic.in/",
+          "confidence": "medium"
+        },
+        "syllabusLink": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no syllabus link found"
+        },
+        "notificationPdfUrl": {
+          "value": null,
+          "confidence": "none",
+          "reason": "candidate page had no PDF link"
+        }
+      },
+      "metadata": {
+        "sourceType": "OFFICIAL",
+        "verificationStatus": "PENDING_MANUAL"
+      }
+    },
+    "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results/": {
+      "hash": "578b953296dd01ec304b0c0afcb3ab9c1555b1499db898659489142aef3de010",
+      "status": "processed",
+      "extractorVersion": 4,
+      "seenAt": "2026-12-10T14:49:40.865Z",
+      "source": "upsc",
+      "row": {
+        "postName": "Results",
+        "organization": "Union Public Service Commission",
+        "category": "UPSC",
+        "listingSection": "AUTO",
+        "state": null,
+        "advertisementNo": null,
+        "totalPosts": null,
+        "applicationStartDate": null,
+        "lastDate": null,
+        "admitCardDate": null,
+        "examDate": null,
+        "resultDate": null,
+        "ageMin": null,
+        "ageMax": null,
+        "eligibility": null,
+        "selectionProcess": null,
+        "officialApplyLink": "https://upsconline.nic.in/",
+        "notificationPdfUrl": null,
+        "syllabusLink": null
+      },
+      "fields": {
+        "postName": {
+          "value": "Results",
           "confidence": "high"
         },
         "advertisementNo": {
@@ -31653,119 +31761,11 @@
         "verificationStatus": "PENDING_MANUAL"
       }
     },
-    "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results/": {
-      "hash": "8116e7459a14bda37853d6a189c004ed48ae242f4876ceabaa75491038ca3f8d",
-      "status": "processed",
-      "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:13.647Z",
-      "source": "upsc",
-      "row": {
-        "postName": "Results",
-        "organization": "Union Public Service Commission",
-        "category": "UPSC",
-        "listingSection": "AUTO",
-        "state": null,
-        "advertisementNo": null,
-        "totalPosts": null,
-        "applicationStartDate": null,
-        "lastDate": null,
-        "admitCardDate": null,
-        "examDate": null,
-        "resultDate": null,
-        "ageMin": null,
-        "ageMax": null,
-        "eligibility": null,
-        "selectionProcess": null,
-        "officialApplyLink": "https://upsconline.nic.in/",
-        "notificationPdfUrl": null,
-        "syllabusLink": null
-      },
-      "fields": {
-        "postName": {
-          "value": "Results",
-          "confidence": "high"
-        },
-        "advertisementNo": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no advertisement number label found"
-        },
-        "totalPosts": {
-          "value": null,
-          "confidence": "low",
-          "withheld": 7,
-          "reason": "withheld \"7\" — counted from an unlabelled \"N posts\" phrase, with nothing naming it a total"
-        },
-        "applicationStartDate": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no labelled, in-range date found"
-        },
-        "lastDate": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no labelled, in-range date found"
-        },
-        "admitCardDate": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no labelled, in-range date found"
-        },
-        "examDate": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no labelled, in-range date found"
-        },
-        "resultDate": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no labelled, in-range date found"
-        },
-        "ageMin": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no labelled age range found"
-        },
-        "ageMax": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no labelled age range found"
-        },
-        "eligibility": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no clearly labelled section found"
-        },
-        "selectionProcess": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no clearly labelled section found"
-        },
-        "officialApplyLink": {
-          "value": "https://upsconline.nic.in/",
-          "confidence": "medium"
-        },
-        "syllabusLink": {
-          "value": null,
-          "confidence": "none",
-          "reason": "no syllabus link found"
-        },
-        "notificationPdfUrl": {
-          "value": null,
-          "confidence": "none",
-          "reason": "candidate page had no PDF link"
-        }
-      },
-      "metadata": {
-        "sourceType": "OFFICIAL",
-        "verificationStatus": "PENDING_MANUAL"
-      }
-    },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/": {
-      "hash": "c8f27a9e200ea5f168fb968e9cc1233d039ea87f3d53a26c37adacc7e311ff7e",
+      "hash": "f33da5b590c247f1586ff69f96e46bb7bb51f2f25147987c71a1c3a958b7dd7e",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:18.690Z",
+      "seenAt": "2026-12-10T14:49:44.888Z",
       "source": "upsc",
       "row": {
         "postName": "Recruitment Cases kept on hold on account of Pending Litigations",
@@ -31868,14 +31868,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/": {
-      "hash": "4b95c0a735931373b85ad6a8f53a0893113f4a4a95d8613f92ababf5e4027e20",
+      "hash": "137a9847556bffa1be4134f49adabbe5cecef4dc52893e80e24b057fa17b2df2",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:21.761Z",
+      "seenAt": "2026-12-10T14:49:48.840Z",
       "source": "upsc",
       "row": {
         "postName": "Schedule for Recruitment Tests and Interviews",
@@ -31978,14 +31978,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/recruitment-tests/notice/": {
-      "hash": "52217b8b68e2223db7caf2f84f3406d06845fe0fa34d5e633501d356aab0e78c",
+      "hash": "91271b97b401eabc35b6879fb75d6b54d2fd2b688bf65714c57485a90f7a68aa",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:25.792Z",
+      "seenAt": "2026-12-10T14:49:52.841Z",
       "source": "upsc",
       "row": {
         "postName": "Notice",
@@ -32089,14 +32089,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/recruitment-tests/results/": {
-      "hash": "ef53fa0c94e2b2449793864b3d1d6e4132eeb8cf1867993874193ddcf0514a40",
+      "hash": "cb8026809334f73d4069520121247cb3b39189b356208711fa23122629485853",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:30.006Z",
+      "seenAt": "2026-12-10T14:49:56.852Z",
       "source": "upsc",
       "row": {
         "postName": "Results",
@@ -32201,10 +32201,10 @@
       }
     },
     "https://upsc.gov.in/recruitment-tests/cut-off-marks/": {
-      "hash": "271970b20c79492281297cc961768f5dfae59dd8c97103eb37cddb9a503a0278",
+      "hash": "1e5543825b1c0dfba0978433b07c022d142fd2544404cbf2d9baba87ed4f6bcf",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:33.601Z",
+      "seenAt": "2026-12-10T14:50:01.451Z",
       "source": "upsc",
       "row": {
         "postName": "Cut-off Marks",
@@ -32307,14 +32307,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/recruitment-tests/result-details/": {
-      "hash": "4a318ae71f41841900387c1be7e5ed00b94804a7f8d78e1c307251276212d501",
+      "hash": "e8071ffc11af53cb35fe9e71060866251441d0a94128f937b18a45a64bd8d0ef",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:37.662Z",
+      "seenAt": "2026-12-10T14:50:04.843Z",
       "source": "upsc",
       "row": {
         "postName": "Result Details",
@@ -32418,14 +32418,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/recruitment-tests/answer-keys/": {
-      "hash": "b1b221dc6facb8a0257eb9c8880b5e2b49a20faf3d921ed35eff6ae4fb837f6f",
+      "hash": "6c0fd284b6320f9aebf718f9d75b16f58cf92ffb990a2e2d5eb9d1ff228f493d",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:41.630Z",
+      "seenAt": "2026-12-10T14:50:08.851Z",
       "source": "upsc",
       "row": {
         "postName": "Answer Keys",
@@ -32528,14 +32528,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/recruitment-tests/question-papers/": {
-      "hash": "062e9280a9a30b5e9c65bb74593bd9fe3b21060661bfe3e6dc9e329d62d2bea4",
+      "hash": "805cdd329c7ed349548ae8f52ef0ac112a8eb2a718276d70ebdfcc2a875c5cc8",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:45.759Z",
+      "seenAt": "2026-12-10T14:50:12.871Z",
       "source": "upsc",
       "row": {
         "postName": "Question Papers",
@@ -32639,14 +32639,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/recruitment-tests/provisional-answer-key/": {
-      "hash": "c571b45b0d30cb4b5715f96424f1adb896db2698409ba95bd9e13484f5e1ff8b",
+      "hash": "064fea9dd764d3f59b12f1c29811a03ce6934d1921668d35d960fcf53e263d06",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:49.644Z",
+      "seenAt": "2026-12-10T14:50:16.805Z",
       "source": "upsc",
       "row": {
         "postName": "Provisional Answer Key",
@@ -32749,14 +32749,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/recruitment-representation-on-question-papers/": {
-      "hash": "ddeece7492a6086ae05ea6c1698d9e5d765a59d82f3896552c15957e0bfd5843",
+      "hash": "5baf191f03b729efdd6299cd8851c5591b71c1954cbcc9a16503486fcb3177b1",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:55.066Z",
+      "seenAt": "2026-12-10T14:50:21.403Z",
       "source": "upsc",
       "row": {
         "postName": "Recruitment Representation on Question Papers",
@@ -32859,14 +32859,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://upsc.gov.in/archived-advertisements/": {
-      "hash": "40476450b09c61e0d6eb7397144eddba4a3a1edafc1dd4a44d801ae77fa38b61",
+      "hash": "15f945a5c95e3d3225e1b9b694f0a4c80173d4e0634fafc984240a2dc0985ce9",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-09T12:07:57.733Z",
+      "seenAt": "2026-12-10T14:50:24.885Z",
       "source": "upsc",
       "row": {
         "postName": "Archives arrow_right_alt",
@@ -32968,8 +32968,8 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-09",
-      "emitCount": 2
+      "lastEmittedOn": "2026-12-10",
+      "emitCount": 3
     },
     "https://sarkariresult.com.cm/bpsc-district-arts-culture-officer-2026/": {
       "hash": "3fcd99f34eca846a5bd4c9648b3a4aa5353902e25006720198e07fce4151789b",
@@ -33088,58 +33088,58 @@
     }
   },
   "zeroCandidateDays": 0,
-  "updatedAt": "2026-12-09T12:08:06.839Z",
+  "updatedAt": "2026-12-10T14:50:36.241Z",
   "sources": {
     "sarkariresult": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-09",
+      "lastOkOn": "2026-12-10",
       "firstFailedOn": null,
       "lastError": null
     },
     "ssc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-09",
+      "lastOkOn": "2026-12-10",
       "firstFailedOn": null,
       "lastError": null
     },
     "rrb": {
-      "consecutiveFailures": 71,
+      "consecutiveFailures": 72,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-29",
       "lastError": "fetch failed for https://rrbcdg.gov.in/robots.txt: Connect Timeout Error (attempted address: rrbcdg.gov.in:443, timeout: 10000ms)"
     },
     "upsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-09",
+      "lastOkOn": "2026-12-10",
       "firstFailedOn": null,
       "lastError": null
     },
     "uppsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-09",
+      "lastOkOn": "2026-12-10",
       "firstFailedOn": null,
       "lastError": null
     },
     "bpsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-09",
+      "lastOkOn": "2026-12-10",
       "firstFailedOn": null,
       "lastError": null
     },
     "rpsc": {
-      "consecutiveFailures": 71,
+      "consecutiveFailures": 72,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-29",
       "lastError": "fetch failed for https://rpsc.rajasthan.gov.in/robots.txt: fetch failed"
     },
     "mppsc": {
-      "consecutiveFailures": 71,
+      "consecutiveFailures": 72,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-29",
       "lastError": "fetch failed for https://mppsc.mp.gov.in/robots.txt: Connect Timeout Error (attempted address: mppsc.mp.gov.in:443, timeout: 10000ms)"
     },
     "ukpsc": {
-      "consecutiveFailures": 71,
+      "consecutiveFailures": 72,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-29",
       "lastError": "fetch failed for https://psc.uk.gov.in/robots.txt: Connect Timeout Error (attempted address: psc.uk.gov.in:443, timeout: 10000ms)"
