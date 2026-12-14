@@ -2,9 +2,9 @@
   "version": 1,
   "requests": {
     "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=50&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": {
-      "etag": "W/\"194d-zoz/dbBdcVtJ3ns+PiFMWN2l7P4\"",
+      "etag": "W/\"191d-GkXE2HVa9JDbaxN9qC3Bqz94lwo\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:45:27.643Z"
+      "checkedAt": "2026-12-14T14:45:03.312Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice_16092026.pdf": {
       "etag": null,
@@ -39,12 +39,12 @@
     "https://uppsc.up.nic.in/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:46:14.228Z"
+      "checkedAt": "2026-12-14T14:45:49.870Z"
     },
     "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:42.692Z"
+      "checkedAt": "2026-12-14T14:59:44.118Z"
     },
     "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO": {
       "etag": null,
@@ -359,7 +359,7 @@
     "https://sarkariresult.com.cm/latest-jobs/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 04:31:41 GMT",
-      "checkedAt": "2026-12-13T13:45:24.822Z"
+      "checkedAt": "2026-12-14T14:45:00.715Z"
     },
     "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/": {
       "etag": null,
@@ -559,7 +559,7 @@
     "https://sarkariresult.com.cm/up-anganwadi-bharti-2026/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:02:20 GMT",
-      "checkedAt": "2026-12-13T13:48:50.864Z"
+      "checkedAt": "2026-12-14T14:48:42.779Z"
     },
     "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1789130301_94035e97.pdf": {
       "etag": "\"b5805-65b345c135d6a\"",
@@ -754,97 +754,97 @@
     "https://sarkariresult.com.cm/upsssc-otr-2026/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:03:46 GMT",
-      "checkedAt": "2026-12-13T13:50:56.833Z"
+      "checkedAt": "2026-12-14T14:50:57.623Z"
     },
     "https://sarkariresult.com.cm/rssb-support-engineer-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:39:01 GMT",
-      "checkedAt": "2026-12-13T13:50:57.256Z"
+      "checkedAt": "2026-12-14T14:50:58.423Z"
     },
     "https://sarkariresult.com.cm/up-police-100000-new-bharti-2026/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:10:14 GMT",
-      "checkedAt": "2026-12-13T13:51:34.878Z"
+      "checkedAt": "2026-12-14T14:51:36.174Z"
     },
     "https://sarkariresult.com.cm/mp-anganwadi-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:04:26 GMT",
-      "checkedAt": "2026-12-13T13:51:36.054Z"
+      "checkedAt": "2026-12-14T14:51:36.767Z"
     },
     "https://sarkariresult.com.cm/bihar-shs-ayush-medical-officer-recruitment-2025-start/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 04:56:49 GMT",
-      "checkedAt": "2026-12-13T13:51:38.023Z"
+      "checkedAt": "2026-12-14T14:51:39.180Z"
     },
     "https://sarkariresult.com.cm/mp-high-court-mphc-class-iv-recruitment-2025-start/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:33:02 GMT",
-      "checkedAt": "2026-12-13T13:51:46.342Z"
+      "checkedAt": "2026-12-14T14:51:47.697Z"
     },
     "https://sarkariresult.com.cm/bssc-laboratory-assistant-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 04:29:34 GMT",
-      "checkedAt": "2026-12-13T13:51:47.268Z"
+      "checkedAt": "2026-12-14T14:51:49.027Z"
     },
     "https://sarkariresult.com.cm/csir-iitr-junior-stenographer-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:05:32 GMT",
-      "checkedAt": "2026-12-13T13:52:18.971Z"
+      "checkedAt": "2026-12-14T14:52:22.044Z"
     },
     "https://iitr.res.in/En/jsadv.pdf": {
       "etag": "\"54bff914ebfdb1:0\"",
       "lastModified": "Wed, 07 May 2025 12:50:09 GMT",
-      "checkedAt": "2026-12-13T13:52:21.704Z"
+      "checkedAt": "2026-12-14T14:52:24.728Z"
     },
     "https://sarkariresult.com.cm/army-102-tes-54-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 04:27:32 GMT",
-      "checkedAt": "2026-12-13T13:52:24.162Z"
+      "checkedAt": "2026-12-14T14:52:27.768Z"
     },
     "https://sarkariresult.com.cm/uppsc-various-post-direct-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:49:04 GMT",
-      "checkedAt": "2026-12-13T13:52:43.291Z"
+      "checkedAt": "2026-12-14T14:52:46.623Z"
     },
     "https://sarkariresult.com.cm/csir-nbri-lucknow-various-post-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:17 GMT",
-      "checkedAt": "2026-12-13T13:52:45.241Z"
+      "checkedAt": "2026-12-14T14:52:48.510Z"
     },
     "https://sarkariresult.com.cm/kgmu-nursing-officer-recruitment-2025-start/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:19 GMT",
-      "checkedAt": "2026-12-13T13:52:47.222Z"
+      "checkedAt": "2026-12-14T14:52:50.543Z"
     },
     "https://kgmu.edu.in/Notice23-04-2025.pdf": {
       "etag": null,
       "lastModified": "Fri, 25 Apr 2025 13:01:46 GMT",
-      "checkedAt": "2026-12-13T13:52:50.719Z"
+      "checkedAt": "2026-12-14T14:52:53.935Z"
     },
     "https://sarkariresult.com.cm/uiic-apprentice-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:25 GMT",
-      "checkedAt": "2026-12-13T13:52:53.264Z"
+      "checkedAt": "2026-12-14T14:52:56.479Z"
     },
     "https://uiic.co.in/sites/default/files/uploads/recruitment/NOTIFICATION%20%20NORTH%20SIGNED.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:53:00.816Z"
+      "checkedAt": "2026-12-14T14:53:04.016Z"
     },
     "https://sarkariresult.com.cm/bhu-junior-clerk-recruitment-2025-date-extend/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:43:03 GMT",
-      "checkedAt": "2026-12-13T13:53:03.273Z"
+      "checkedAt": "2026-12-14T14:53:06.569Z"
     },
     "https://sarkariresult.com.cm/allahabad-university-teaching-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:33 GMT",
-      "checkedAt": "2026-12-13T13:53:05.257Z"
+      "checkedAt": "2026-12-14T14:53:08.518Z"
     },
     "https://sarkariresult.com.cm/uksssc-assistant-accountant-and-other-post-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:35 GMT",
-      "checkedAt": "2026-12-13T13:53:07.255Z"
+      "checkedAt": "2026-12-14T14:53:10.504Z"
     },
     "https://sarkariresult.com.cm/bihar-cet-b-ed-online-form-2025/": {
       "etag": null,
@@ -854,137 +854,137 @@
     "https://sarkariresult.com.cm/mppsc-food-safety-officer-fso-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:39 GMT",
-      "checkedAt": "2026-12-13T13:53:09.255Z"
+      "checkedAt": "2026-12-14T14:53:12.545Z"
     },
     "https://sarkariresult.com.cm/up-police-jail-warder-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:41 GMT",
-      "checkedAt": "2026-12-13T13:53:46.565Z"
+      "checkedAt": "2026-12-14T14:53:49.862Z"
     },
     "https://sarkariresult.com.cm/ncrtc-various-post-vacancy-cancelled-notice-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:43 GMT",
-      "checkedAt": "2026-12-13T13:53:47.474Z"
+      "checkedAt": "2026-12-14T14:53:50.681Z"
     },
     "https://sarkariresult.com.cm/uppsc-various-post-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:45 GMT",
-      "checkedAt": "2026-12-13T13:53:49.737Z"
+      "checkedAt": "2026-12-14T14:53:52.969Z"
     },
     "https://sarkariresult.com.cm/allahabad-high-court-research-associates-recruitment-2025-start/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:47 GMT",
-      "checkedAt": "2026-12-13T13:53:51.716Z"
+      "checkedAt": "2026-12-14T14:53:54.843Z"
     },
     "https://sarkariresult.com.cm/rail-wheel-factory-rwf-apprentices-online-form-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:20:57 GMT",
-      "checkedAt": "2026-12-13T13:53:53.723Z"
+      "checkedAt": "2026-12-14T14:53:56.969Z"
     },
     "https://sarkariresult.com.cm/upsc-assistant-professor-online-form-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:51 GMT",
-      "checkedAt": "2026-12-13T13:53:55.742Z"
+      "checkedAt": "2026-12-14T14:53:58.977Z"
     },
     "https://sarkariresult.com.cm/union-bank-of-india-apprentice-recruitment-2025-date-extend/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:53 GMT",
-      "checkedAt": "2026-12-13T13:53:57.724Z"
+      "checkedAt": "2026-12-14T14:54:00.989Z"
     },
     "https://sarkariresult.com.cm/madhya-pradesh-mppsc-assistant-professor-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:55 GMT",
-      "checkedAt": "2026-12-13T13:53:59.736Z"
+      "checkedAt": "2026-12-14T14:54:02.970Z"
     },
     "https://sarkariresult.com.cm/indian-overseas-bank-iob-apprentice-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:57 GMT",
-      "checkedAt": "2026-12-13T13:54:01.752Z"
+      "checkedAt": "2026-12-14T14:54:04.983Z"
     },
     "https://sarkariresult.com.cm/iffco-apprentice-recruitment-2025-2/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:06:59 GMT",
-      "checkedAt": "2026-12-13T13:54:03.725Z"
+      "checkedAt": "2026-12-14T14:54:06.973Z"
     },
     "https://sarkariresult.com.cm/secl-apprentice-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:07:01 GMT",
-      "checkedAt": "2026-12-13T13:54:05.730Z"
+      "checkedAt": "2026-12-14T14:54:08.961Z"
     },
     "https://sarkariresult.com.cm/indian-army-ncc-special-entry-scheme-58th-course-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:07:03 GMT",
-      "checkedAt": "2026-12-13T13:54:07.723Z"
+      "checkedAt": "2026-12-14T14:54:10.984Z"
     },
     "https://sarkariresult.com.cm/mp-rojgar-panjiyan-online-form-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:07:05 GMT",
-      "checkedAt": "2026-12-13T13:54:09.718Z"
+      "checkedAt": "2026-12-14T14:54:12.966Z"
     },
     "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:16:54 GMT",
-      "checkedAt": "2026-12-13T13:54:11.762Z"
+      "checkedAt": "2026-12-14T14:54:14.981Z"
     },
     "https://sarkariresult.com.cm/ntpc-assistant-executive-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 04:58:49 GMT",
-      "checkedAt": "2026-12-13T13:54:13.735Z"
+      "checkedAt": "2026-12-14T14:54:16.958Z"
     },
     "https://sarkariresult.com.cm/up-aganwadi-recruitment-2024-apply-now/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:01:29 GMT",
-      "checkedAt": "2026-12-13T13:54:15.751Z"
+      "checkedAt": "2026-12-14T14:54:18.982Z"
     },
     "https://www.upanganwadibharti.in/uploadOrder/ordercopy1737811417.pdf": {
       "etag": "\"12036c-62c87c0379e66\"",
       "lastModified": "Sat, 25 Jan 2025 13:23:37 GMT",
-      "checkedAt": "2026-12-13T13:54:19.255Z"
+      "checkedAt": "2026-12-14T14:54:22.482Z"
     },
     "https://sarkariresult.com.cm/csir-iict-junior-secretariat-assistant-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:07:17 GMT",
-      "checkedAt": "2026-12-13T13:54:21.822Z"
+      "checkedAt": "2026-12-14T14:54:25.858Z"
     },
     "https://sarkariresult.com.cm/iocl-apprentice-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:07:19 GMT",
-      "checkedAt": "2026-12-13T13:54:23.735Z"
+      "checkedAt": "2026-12-14T14:54:27.004Z"
     },
     "https://sarkariresult.com.cm/indian-air-force-airmen-group-y-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:20:53 GMT",
-      "checkedAt": "2026-12-13T13:54:25.753Z"
+      "checkedAt": "2026-12-14T14:54:28.977Z"
     },
     "https://sarkariresult.com.cm/railway-rrc-ner-gorakhpur-apprentice-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:07:57 GMT",
-      "checkedAt": "2026-12-13T13:55:03.052Z"
+      "checkedAt": "2026-12-14T14:55:06.469Z"
     },
     "https://sarkariresult.com.cm/mpesb-group-4-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:51:03 GMT",
-      "checkedAt": "2026-12-13T13:55:04.223Z"
+      "checkedAt": "2026-12-14T14:55:07.209Z"
     },
     "https://sarkariresult.com.cm/bombay-high-court-clerk-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:08:01 GMT",
-      "checkedAt": "2026-12-13T13:55:06.227Z"
+      "checkedAt": "2026-12-14T14:55:09.487Z"
     },
     "https://sarkariresult.com.cm/bhel-engineer-trainee-and-supervisor-trainee-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 05:37:02 GMT",
-      "checkedAt": "2026-12-13T13:55:08.213Z"
+      "checkedAt": "2026-12-14T14:55:11.495Z"
     },
     "https://sarkariresult.com.cm/mazagon-dock-mdl-graduate-diploma-apprentice-recruitment-2025/": {
       "etag": null,
       "lastModified": "Sun, 20 Sep 2026 06:08:05 GMT",
-      "checkedAt": "2026-12-13T13:55:10.245Z"
+      "checkedAt": "2026-12-14T14:55:13.497Z"
     },
     "https://mazagondock.in/app/writereaddata/career/MDL_ATS_BOAT_Batch_2024_25_Rules_Regulations_AdvtNo_-_MDLATS-02-2024_15012025_115202534553PM.pdf": {
       "etag": "\"f8869753667db1:0\"",
       "lastModified": "Wed, 15 Jan 2025 10:15:53 GMT",
-      "checkedAt": "2026-12-13T13:55:14.075Z"
+      "checkedAt": "2026-12-14T14:55:17.536Z"
     },
     "https://www.upsc.gov.in/sites/default/files/Notif-CGSPE-2027-Engl-020926.pdf": {
       "etag": null,
@@ -999,7 +999,7 @@
     "https://sarkariresult.com.cm/ksssci-non-teaching-online-form-2024-apply-now/": {
       "etag": null,
       "lastModified": "Mon, 21 Sep 2026 05:36:00 GMT",
-      "checkedAt": "2026-12-13T13:55:16.602Z"
+      "checkedAt": "2026-12-14T14:55:21.335Z"
     },
     "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/": {
       "etag": null,
@@ -1039,12 +1039,12 @@
     "https://sarkariresult.com.cm/indian-army-ssc-tech-online-form-2025-start/": {
       "etag": null,
       "lastModified": "Wed, 23 Sep 2026 05:18:25 GMT",
-      "checkedAt": "2026-12-13T13:55:18.546Z"
+      "checkedAt": "2026-12-14T14:55:21.798Z"
     },
     "https://cbcindia.gov.in/cbc/public/uploads/client-request/English-10601-11-0013-2425-676d4d392cb52-1735216441-creatives.pdf": {
       "etag": "\"88fb4-62a2b8f92d0f0\"",
       "lastModified": "Thu, 26 Dec 2024 12:34:00 GMT",
-      "checkedAt": "2026-12-13T13:55:22.092Z"
+      "checkedAt": "2026-12-14T14:55:25.589Z"
     },
     "https://sarkariresult.com.cm/ibps-hindi-officer-sep26/": {
       "etag": null,
@@ -1099,12 +1099,12 @@
     "https://sarkariresult.com.cm/hdfc-bank-po-recruitment-2025/": {
       "etag": null,
       "lastModified": "Tue, 29 Sep 2026 06:17:41 GMT",
-      "checkedAt": "2026-12-13T13:55:25.334Z"
+      "checkedAt": "2026-12-14T14:55:28.229Z"
     },
     "https://sarkariresult.com.cm/telangana-high-court-recruitment-2025/": {
       "etag": null,
       "lastModified": "Tue, 29 Sep 2026 06:17:43 GMT",
-      "checkedAt": "2026-12-13T13:55:26.528Z"
+      "checkedAt": "2026-12-14T14:55:30.099Z"
     },
     "https://tshc.gov.in/documents/NORMAL_Recruitment_2025_01_02T17_49_56.pdf": {
       "etag": null,
@@ -1114,7 +1114,7 @@
     "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/": {
       "etag": null,
       "lastModified": "Tue, 29 Sep 2026 06:04:38 GMT",
-      "checkedAt": "2026-12-13T13:48:33.214Z"
+      "checkedAt": "2026-12-14T14:47:12.151Z"
     },
     "https://sarkariresult.com.cm/canara-bank-apprentice-2026/": {
       "etag": null,
@@ -1134,27 +1134,27 @@
     "https://sarkariresult.com.cm/central-bank-of-india-so-online-form-2025/": {
       "etag": null,
       "lastModified": "Wed, 30 Sep 2026 06:07:12 GMT",
-      "checkedAt": "2026-12-13T13:56:04.193Z"
+      "checkedAt": "2026-12-14T14:56:07.481Z"
     },
     "https://sarkariresult.com.cm/csir-crri-scientist-online-form-2024/": {
       "etag": null,
       "lastModified": "Wed, 30 Sep 2026 06:07:14 GMT",
-      "checkedAt": "2026-12-13T13:56:04.741Z"
+      "checkedAt": "2026-12-14T14:56:08.276Z"
     },
     "https://sarkariresult.com.cm/rsmssb-paramedical-staff-online-form-2025/": {
       "etag": null,
       "lastModified": "Thu, 01 Oct 2026 06:39:27 GMT",
-      "checkedAt": "2026-12-13T13:56:07.027Z"
+      "checkedAt": "2026-12-14T14:56:10.594Z"
     },
     "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025-online-form/": {
       "etag": null,
       "lastModified": "Thu, 01 Oct 2026 06:39:29 GMT",
-      "checkedAt": "2026-12-13T13:56:09.033Z"
+      "checkedAt": "2026-12-14T14:56:12.545Z"
     },
     "https://sarkariresult.com.cm/mahatransco-various-post-recruitment-2024/": {
       "etag": null,
       "lastModified": "Thu, 01 Oct 2026 06:39:31 GMT",
-      "checkedAt": "2026-12-13T13:56:11.018Z"
+      "checkedAt": "2026-12-14T14:56:14.557Z"
     },
     "https://sarkariresult.com.cm/mpesb-group-3-sub-engineer-2026/": {
       "etag": null,
@@ -1234,27 +1234,27 @@
     "https://sarkariresult.com.cm/railway-rrc-nwr-apprentice-recruitment-2024/": {
       "etag": null,
       "lastModified": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "checkedAt": "2026-12-13T13:56:13.000Z"
+      "checkedAt": "2026-12-14T14:56:16.547Z"
     },
     "https://sssc.uk.gov.in/files/addpolice.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:56:16.586Z"
+      "checkedAt": "2026-12-14T14:56:20.088Z"
     },
     "https://sarkariresult.com.cm/national-bank-ncbl-clerk-recruitment-2024/": {
       "etag": null,
       "lastModified": "Tue, 06 Oct 2026 07:00:06 GMT",
-      "checkedAt": "2026-12-13T13:56:19.797Z"
+      "checkedAt": "2026-12-14T14:56:22.534Z"
     },
     "https://sarkariresult.com.cm/cuh-haryana-non-teaching-online-form-2024/": {
       "etag": null,
       "lastModified": "Tue, 06 Oct 2026 06:23:24 GMT",
-      "checkedAt": "2026-12-13T13:56:20.735Z"
+      "checkedAt": "2026-12-14T14:56:24.550Z"
     },
     "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/": {
       "etag": null,
       "lastModified": "Tue, 06 Oct 2026 05:53:31 GMT",
-      "checkedAt": "2026-12-13T13:56:23.011Z"
+      "checkedAt": "2026-12-14T14:56:26.588Z"
     },
     "https://sarkariresult.com.cm/indian-coast-guard-cgept-01-2027-02-2027/": {
       "etag": null,
@@ -1289,12 +1289,12 @@
     "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/": {
       "etag": null,
       "lastModified": "Thu, 08 Oct 2026 06:47:31 GMT",
-      "checkedAt": "2026-12-13T13:57:00.337Z"
+      "checkedAt": "2026-12-14T14:57:04.011Z"
     },
     "https://sarkariresult.com.cm/central-bank-of-india-specialist-officer-so-recruitment-2024/": {
       "etag": null,
       "lastModified": "Thu, 08 Oct 2026 06:47:33 GMT",
-      "checkedAt": "2026-12-13T13:57:01.519Z"
+      "checkedAt": "2026-12-14T14:57:04.650Z"
     },
     "https://sarkariresult.com.cm/nicl-ao-2026/": {
       "etag": null,
@@ -1314,7 +1314,7 @@
     "https://sarkariresult.com.cm/rajasthan-safai-karamchari-recruitment-2024/": {
       "etag": null,
       "lastModified": "Mon, 12 Oct 2026 05:07:18 GMT",
-      "checkedAt": "2026-12-13T13:57:03.479Z"
+      "checkedAt": "2026-12-14T14:57:07.034Z"
     },
     "https://lsg.urban.rajasthan.gov.in/content/dam/raj/udh/lsgs/lsg-jaipur/Order/Order2024/November/rajkaj_1732121801548.pdf": {
       "etag": null,
@@ -1734,12 +1734,12 @@
     "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025/": {
       "etag": null,
       "lastModified": "Sun, 01 Nov 2026 05:15:55 GMT",
-      "checkedAt": "2026-12-13T13:57:40.854Z"
+      "checkedAt": "2026-12-14T14:57:44.435Z"
     },
     "https://sarkariresult.com.cm/afcat-01-2027-nov26/": {
       "etag": null,
       "lastModified": "Tue, 03 Nov 2026 05:44:56 GMT",
-      "checkedAt": "2026-12-13T13:49:07.325Z"
+      "checkedAt": "2026-12-14T14:47:25.402Z"
     },
     "https://sarkariresult.com.cm/ongc-apprentice-2026/": {
       "etag": null,
@@ -1889,7 +1889,7 @@
     "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:49:15.050Z"
+      "checkedAt": "2026-12-14T14:47:32.979Z"
     },
     "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf": {
       "etag": "\"f162a-65f98288d3125\"",
@@ -1899,7 +1899,7 @@
     "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/": {
       "etag": null,
       "lastModified": "Fri, 13 Nov 2026 12:31:43 GMT",
-      "checkedAt": "2026-12-13T13:48:34.114Z"
+      "checkedAt": "2026-12-14T14:48:37.775Z"
     },
     "https://ssc.gov.in/api/general-website/portal/City%20live%20CPO%20Exam%20notice_13112026.pdf": {
       "etag": null,
@@ -1907,9 +1907,9 @@
       "checkedAt": "2026-11-27T09:12:33.074Z"
     },
     "https://bpsc.bihar.gov.in/advertisement/": {
-      "etag": "\"6c1b68544868785ae40856721f75c136\"",
-      "lastModified": "Sun, 13 Dec 2026 13:46:17 GMT",
-      "checkedAt": "2026-12-13T13:46:18.147Z"
+      "etag": "\"b6f128f254ce546f1e57687cd2e34be9\"",
+      "lastModified": "Mon, 14 Dec 2026 14:45:53 GMT",
+      "checkedAt": "2026-12-14T14:45:53.819Z"
     },
     "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf": {
       "etag": "\"6af6f7fb-57985\"",
@@ -1924,27 +1924,27 @@
     "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/": {
       "etag": null,
       "lastModified": "Tue, 17 Nov 2026 05:11:19 GMT",
-      "checkedAt": "2026-12-13T13:50:11.432Z"
+      "checkedAt": "2026-12-14T14:48:28.637Z"
     },
     "https://bpsc.bihar.gov.in/hi/advertisement-2/": {
-      "etag": "\"b7f6321f709a5dc08a8d73add2b64ff1\"",
-      "lastModified": "Sun, 13 Dec 2026 13:59:44 GMT",
-      "checkedAt": "2026-12-13T13:59:44.597Z"
+      "etag": "\"30f420d2d51cf73fd1793ff5a6f30834\"",
+      "lastModified": "Mon, 14 Dec 2026 14:59:46 GMT",
+      "checkedAt": "2026-12-14T14:59:46.290Z"
     },
     "https://bpsc.bihar.gov.in/tender-notices/": {
-      "etag": "\"d42c0abbcf278f39dd6629a499c5319e\"",
-      "lastModified": "Sun, 13 Dec 2026 13:59:45 GMT",
-      "checkedAt": "2026-12-13T13:59:45.560Z"
+      "etag": "\"7f83cb3012f466b2055a121d85f58540\"",
+      "lastModified": "Mon, 14 Dec 2026 14:59:46 GMT",
+      "checkedAt": "2026-12-14T14:59:47.102Z"
     },
     "https://bpsc.bihar.gov.in/advertisement/$%7Bfile.url%7D": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:49.348Z"
+      "checkedAt": "2026-12-14T14:59:50.959Z"
     },
     "https://sarkariresult.com.cm/uksssc-police-constable-2026/": {
       "etag": null,
       "lastModified": "Wed, 18 Nov 2026 06:36:01 GMT",
-      "checkedAt": "2026-12-13T13:49:19.448Z"
+      "checkedAt": "2026-12-14T14:49:27.132Z"
     },
     "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf": {
       "etag": "\"dd99e210c854c1729dada6d1e4bdf9db\"",
@@ -1954,7 +1954,7 @@
     "https://sarkariresult.com.cm/rssb-junior-engineer-2026/": {
       "etag": null,
       "lastModified": "Wed, 18 Nov 2026 07:34:58 GMT",
-      "checkedAt": "2026-12-13T13:50:19.109Z"
+      "checkedAt": "2026-12-14T14:50:20.236Z"
     },
     "https://ssc.gov.in/api/general-website/portal/noticectgd_17112026.pdf": {
       "etag": null,
@@ -1974,7 +1974,7 @@
     "https://sarkariresult.com.cm/uptet-2027-feb-exam/": {
       "etag": null,
       "lastModified": "Thu, 19 Nov 2026 05:54:55 GMT",
-      "checkedAt": "2026-12-13T13:47:56.034Z"
+      "checkedAt": "2026-12-14T14:47:41.467Z"
     },
     "https://sarkariresult.com.cm/haryana-htet-online-form-2026/": {
       "etag": null,
@@ -1997,14 +1997,14 @@
       "checkedAt": "2026-12-09T12:06:20.842Z"
     },
     "https://upsc.gov.in/recruitment/recruitment-advertisement": {
-      "etag": "\"bghpvwcr61kbo\"",
+      "etag": "\"hnnk74d5kq1kb2\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:46:11.862Z"
+      "checkedAt": "2026-12-14T14:45:47.452Z"
     },
     "https://sarkariresult.com.cm/uppsc-civil-judge-pcs-j-2026/": {
       "etag": null,
       "lastModified": "Fri, 20 Nov 2026 06:03:03 GMT",
-      "checkedAt": "2026-12-13T13:50:10.501Z"
+      "checkedAt": "2026-12-14T14:50:18.509Z"
     },
     "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795004404_769021a7.pdf": {
       "etag": "\"46d833-6608c07e7fd2e\"",
@@ -2024,42 +2024,42 @@
     "https://sarkariresult.com.cm/upsc-nda-na-i-2027/": {
       "etag": null,
       "lastModified": "Tue, 24 Nov 2026 10:22:19 GMT",
-      "checkedAt": "2026-12-13T13:49:31.450Z"
+      "checkedAt": "2026-12-14T14:49:39.216Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice_23112026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:03.564Z"
+      "checkedAt": "2026-12-14T14:58:05.063Z"
     },
     "https://sarkariresult.com.cm/upsc-cds-i-2027/": {
       "etag": null,
       "lastModified": "Thu, 26 Nov 2026 06:14:43 GMT",
-      "checkedAt": "2026-12-13T13:49:33.447Z"
+      "checkedAt": "2026-12-14T14:49:41.137Z"
     },
     "https://sarkariresult.com.cm/coconut-development-various-post-2026/": {
       "etag": null,
       "lastModified": "Thu, 26 Nov 2026 06:15:17 GMT",
-      "checkedAt": "2026-12-13T13:50:03.744Z"
+      "checkedAt": "2026-12-14T14:50:12.232Z"
     },
     "https://coconutboard.in/CDBREC2026/Images/Recruitment%20Notice%20English.pdf": {
       "etag": "\"04f1e828172dd1:0\"",
       "lastModified": "Thu, 12 Nov 2026 08:40:45 GMT",
-      "checkedAt": "2026-12-13T13:50:07.211Z"
+      "checkedAt": "2026-12-14T14:50:15.719Z"
     },
     "https://sarkariresult.com.cm/gail-senior-engineer-officer-posts-recruitment-2024/": {
       "etag": null,
       "lastModified": "Thu, 26 Nov 2026 06:19:19 GMT",
-      "checkedAt": "2026-12-13T13:57:41.983Z"
+      "checkedAt": "2026-12-14T14:57:45.586Z"
     },
     "https://sarkariresult.com.cm/haryana-htet-online-form-2024/": {
       "etag": null,
       "lastModified": "Thu, 26 Nov 2026 06:16:36 GMT",
-      "checkedAt": "2026-12-13T13:57:43.961Z"
+      "checkedAt": "2026-12-14T14:57:47.540Z"
     },
     "https://bseh.org.in/uploads/files/1c0ec0c077a60bedeb07b163bc2b2aaf.pdf": {
       "etag": "\"6724a180-17b6a1\"",
       "lastModified": "Fri, 01 Nov 2024 09:38:08 GMT",
-      "checkedAt": "2026-12-13T13:57:47.788Z"
+      "checkedAt": "2026-12-14T14:57:51.396Z"
     },
     "https://sarkariresult.com.cm/reet-recruitment-2024/": {
       "etag": null,
@@ -2079,17 +2079,17 @@
     "https://ssc.gov.in/api/general-website/portal/Important%20notice%20GD%20Constable%202026_25112026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:01.564Z"
+      "checkedAt": "2026-12-14T14:58:03.062Z"
     },
     "https://sarkariresult.com.cm/bpsc-aedo-nov26/": {
       "etag": null,
       "lastModified": "Fri, 27 Nov 2026 06:01:36 GMT",
-      "checkedAt": "2026-12-13T13:49:45.444Z"
+      "checkedAt": "2026-12-14T14:49:53.135Z"
     },
     "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-zjoft8.pdf": {
       "etag": "\"3ba50-6612cb42a834c-gzip\"",
       "lastModified": "Thu, 26 Nov 2026 12:01:29 GMT",
-      "checkedAt": "2026-12-13T13:49:47.761Z"
+      "checkedAt": "2026-12-14T14:49:55.833Z"
     },
     "https://sarkariresult.com.cm/ecil-graduates-diploma-apprentices-2026/": {
       "etag": null,
@@ -2104,17 +2104,17 @@
     "https://sarkariresult.com.cm/bpsc-agriculture-various-post-2026/": {
       "etag": null,
       "lastModified": "Sat, 28 Nov 2026 07:51:28 GMT",
-      "checkedAt": "2026-12-13T13:49:59.427Z"
+      "checkedAt": "2026-12-14T14:50:07.796Z"
     },
     "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-8n7etp.pdf": {
       "etag": "\"3f876-6612cbec21c10-gzip\"",
       "lastModified": "Thu, 26 Nov 2026 12:04:27 GMT",
-      "checkedAt": "2026-12-13T13:50:02.009Z"
+      "checkedAt": "2026-12-14T14:50:10.393Z"
     },
     "https://ssc.gov.in/api/general-website/portal/Notice_for_re-exam_SICPO_2026_27112026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:57:57.561Z"
+      "checkedAt": "2026-12-14T14:57:59.061Z"
     },
     "https://sarkariresult.com.cm/bihar-shsb-cho-recruitment-2024/": {
       "etag": null,
@@ -2124,287 +2124,292 @@
     "https://ssc.gov.in/api/general-website/portal/vacancy_27112026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:57:59.564Z"
+      "checkedAt": "2026-12-14T14:58:01.066Z"
     },
     "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/": {
       "etag": null,
       "lastModified": "Tue, 01 Dec 2026 11:48:06 GMT",
-      "checkedAt": "2026-12-13T13:47:49.991Z"
+      "checkedAt": "2026-12-14T14:47:36.288Z"
     },
     "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027/": {
       "etag": null,
       "lastModified": "Tue, 01 Dec 2026 12:04:04 GMT",
-      "checkedAt": "2026-12-13T13:48:42.395Z"
+      "checkedAt": "2026-12-14T14:48:19.723Z"
     },
     "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf": {
       "etag": "\"622fc9d06863a68ba92d1ae0ec2effa1\"",
       "lastModified": "Mon, 30 Nov 2026 09:25:35 GMT",
-      "checkedAt": "2026-12-13T13:48:48.327Z"
+      "checkedAt": "2026-12-14T14:48:26.032Z"
     },
     "https://sarkariresult.com.cm/bseb-deled-2027/": {
       "etag": null,
       "lastModified": "Tue, 01 Dec 2026 12:21:56 GMT",
-      "checkedAt": "2026-12-13T13:48:40.415Z"
+      "checkedAt": "2026-12-14T14:48:17.784Z"
     },
     "https://sarkariresult.com.cm/bpsc-ageqd-2026/": {
       "etag": null,
       "lastModified": "Tue, 01 Dec 2026 12:21:58 GMT",
-      "checkedAt": "2026-12-13T13:49:49.419Z"
+      "checkedAt": "2026-12-14T14:49:57.781Z"
     },
     "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf": {
       "etag": "\"5c52-66140ae6e497c-gzip\"",
       "lastModified": "Fri, 27 Nov 2026 11:51:32 GMT",
-      "checkedAt": "2026-12-13T13:49:50.983Z"
+      "checkedAt": "2026-12-14T14:49:59.336Z"
     },
     "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/": {
       "etag": null,
       "lastModified": "Tue, 01 Dec 2026 13:41:15 GMT",
-      "checkedAt": "2026-12-13T13:49:53.434Z"
+      "checkedAt": "2026-12-14T14:50:01.803Z"
     },
     "https://sarkariresult.com.cm/uksssc-draughtsman-other-post-2026/": {
       "etag": null,
       "lastModified": "Tue, 01 Dec 2026 12:22:01 GMT",
-      "checkedAt": "2026-12-13T13:49:55.430Z"
+      "checkedAt": "2026-12-14T14:50:03.805Z"
     },
     "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf": {
       "etag": "\"ddedf4475b570bd3dccd8265b8e9515e\"",
       "lastModified": "Mon, 30 Nov 2026 12:15:29 GMT",
-      "checkedAt": "2026-12-13T13:49:57.129Z"
+      "checkedAt": "2026-12-14T14:50:05.495Z"
     },
     "https://sarkariresult.com.cm/pspcl-lineman-apprentice-2026/": {
       "etag": null,
       "lastModified": "Tue, 01 Dec 2026 13:21:03 GMT",
-      "checkedAt": "2026-12-13T13:49:43.428Z"
+      "checkedAt": "2026-12-14T14:49:51.148Z"
     },
     "https://sarkariresult.com.cm/uksssc-si-other-post-2026/": {
       "etag": null,
       "lastModified": "Tue, 01 Dec 2026 12:21:13 GMT",
-      "checkedAt": "2026-12-13T13:49:03.326Z"
+      "checkedAt": "2026-12-14T14:49:21.173Z"
     },
     "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf": {
       "etag": "\"89d500fc0029578ac4392e88aa23677f\"",
       "lastModified": "Wed, 25 Nov 2026 13:02:39 GMT",
-      "checkedAt": "2026-12-13T13:49:05.263Z"
+      "checkedAt": "2026-12-14T14:49:22.811Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice_02122026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:57:55.564Z"
+      "checkedAt": "2026-12-14T14:57:57.062Z"
     },
     "https://sarkariresult.com.cm/ccl-apprentice-2026/": {
       "etag": null,
       "lastModified": "Thu, 03 Dec 2026 11:43:38 GMT",
-      "checkedAt": "2026-12-13T13:49:41.446Z"
+      "checkedAt": "2026-12-14T14:49:49.224Z"
     },
     "https://sarkariresult.com.cm/up-police-si-2027/": {
       "etag": null,
       "lastModified": "Sat, 05 Dec 2026 07:00:17 GMT",
-      "checkedAt": "2026-12-13T13:47:42.012Z"
+      "checkedAt": "2026-12-14T14:47:19.468Z"
     },
     "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf": {
       "etag": "\"6b70f1bac383dd1:0\"",
       "lastModified": "Fri, 04 Dec 2026 07:47:36 GMT",
-      "checkedAt": "2026-12-13T13:47:43.596Z"
+      "checkedAt": "2026-12-14T14:47:20.921Z"
     },
     "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:47:53.556Z"
+      "checkedAt": "2026-12-14T14:47:38.880Z"
     },
     "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf": {
       "etag": "\"3ea9515c08c9392b0234ef758072519b\"",
       "lastModified": "Fri, 04 Dec 2026 11:07:43 GMT",
-      "checkedAt": "2026-12-13T13:49:20.855Z"
+      "checkedAt": "2026-12-14T14:49:28.433Z"
     },
     "https://sarkariresult.com.cm/nscl-national-seeds-2026/": {
       "etag": null,
       "lastModified": "Sat, 05 Dec 2026 07:44:27 GMT",
-      "checkedAt": "2026-12-13T13:48:57.683Z"
+      "checkedAt": "2026-12-14T14:48:48.746Z"
     },
     "https://ssc.gov.in/api/general-website/portal/Corrigendum_English_04122026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:57:52.316Z"
+      "checkedAt": "2026-12-14T14:57:53.882Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice_03122026.pdf": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:57:53.564Z"
+      "checkedAt": "2026-12-14T14:57:55.058Z"
     },
     "https://sarkariresult.com.cm/iocl-panipath-refinary-apprentice-2026/": {
       "etag": null,
       "lastModified": "Sat, 05 Dec 2026 08:21:26 GMT",
-      "checkedAt": "2026-12-13T13:49:35.428Z"
+      "checkedAt": "2026-12-14T14:49:43.134Z"
     },
     "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf": {
       "etag": "\"1dd83d03792de5c\"",
       "lastModified": "Fri, 04 Dec 2026 09:17:00 GMT",
-      "checkedAt": "2026-12-13T13:49:39.659Z"
+      "checkedAt": "2026-12-14T14:49:47.178Z"
     },
     "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/": {
       "etag": null,
       "lastModified": "Tue, 08 Dec 2026 11:12:23 GMT",
-      "checkedAt": "2026-12-13T13:49:17.349Z"
+      "checkedAt": "2026-12-14T14:49:25.124Z"
     },
     "https://upsc.gov.in/advertisements/": {
-      "etag": "\"34he0846jv1kb2\"",
+      "etag": "\"rnp3q6n6iu1kbo\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:08.444Z"
+      "checkedAt": "2026-12-14T14:58:09.490Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/applicants-list/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:11.985Z"
+      "checkedAt": "2026-12-14T14:58:13.482Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/notices/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:15.825Z"
+      "checkedAt": "2026-12-14T14:58:17.547Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/corrigendum/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:19.931Z"
+      "checkedAt": "2026-12-14T14:58:21.559Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/scrutiny/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:24.059Z"
+      "checkedAt": "2026-12-14T14:58:26.343Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/interview-schedules/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:28.328Z"
+      "checkedAt": "2026-12-14T14:58:29.870Z"
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/results/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:31.940Z"
+      "checkedAt": "2026-12-14T14:58:33.544Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list/": {
-      "etag": "\"ijhyiu855g3cjj\"",
+      "etag": "\"3n4tc29y6r3ckl\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:36.066Z"
+      "checkedAt": "2026-12-14T14:58:37.452Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/notices/": {
-      "etag": "\"amzysylt7r1mlp\"",
+      "etag": "\"ryi1qph1v51mlp\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:39.939Z"
+      "checkedAt": "2026-12-14T14:58:41.493Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/corrigendum/": {
-      "etag": "\"14d8n7ffozd1i36\"",
+      "etag": "\"ztjotrahxb1i36\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:43.980Z"
+      "checkedAt": "2026-12-14T14:58:45.522Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny/": {
-      "etag": "\"e7nqu6hq3g3oby\"",
+      "etag": "\"cyh2t1m2bt3o6a\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:47.974Z"
+      "checkedAt": "2026-12-14T14:58:49.511Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/interview-schedules/": {
-      "etag": "\"1784nokidd71i5b\"",
+      "etag": "\"xrsuf4a8zb1i5b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:52.196Z"
+      "checkedAt": "2026-12-14T14:58:53.856Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:56.219Z"
+      "checkedAt": "2026-12-14T14:58:57.597Z"
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:58:59.929Z"
+      "checkedAt": "2026-12-14T14:59:01.539Z"
     },
     "https://upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/": {
-      "etag": "\"10j2xgsqoqe1i4c\"",
+      "etag": "\"38gwsu1f271i5b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:03.851Z"
+      "checkedAt": "2026-12-14T14:59:05.488Z"
     },
     "https://upsc.gov.in/recruitment-tests/notice/": {
-      "etag": "\"jul7jjuiz82dis\"",
+      "etag": "\"11m740rv4p2di6\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:08.033Z"
+      "checkedAt": "2026-12-14T14:59:09.449Z"
     },
     "https://upsc.gov.in/recruitment-tests/results/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:11.946Z"
+      "checkedAt": "2026-12-14T14:59:13.928Z"
     },
     "https://upsc.gov.in/recruitment-tests/cut-off-marks/": {
-      "etag": "\"agtqql1d9i1i72\"",
+      "etag": "\"yk5iasohwi1i72\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:16.532Z"
+      "checkedAt": "2026-12-14T14:59:17.572Z"
     },
     "https://upsc.gov.in/recruitment-tests/result-details/": {
-      "etag": "\"q9ns09mq1y1j2l\"",
+      "etag": "\"9j7zxtbyxd1j1z\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:19.936Z"
+      "checkedAt": "2026-12-14T14:59:21.659Z"
     },
     "https://upsc.gov.in/recruitment-tests/answer-keys/": {
-      "etag": "\"kn3r287go11i6i\"",
+      "etag": "\"16km2cfu1891i5w\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:24.027Z"
+      "checkedAt": "2026-12-14T14:59:25.502Z"
     },
     "https://upsc.gov.in/recruitment-tests/question-papers/": {
-      "etag": "\"mincwpmllv217e\"",
+      "etag": "\"13duxoz83u2217e\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:27.982Z"
+      "checkedAt": "2026-12-14T14:59:29.496Z"
     },
     "https://upsc.gov.in/recruitment-tests/provisional-answer-key/": {
-      "etag": "\"coexseoa5a1hyu\"",
+      "etag": "\"tpsijo76oc1hyu\"",
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:31.972Z"
+      "checkedAt": "2026-12-14T14:59:33.634Z"
     },
     "https://upsc.gov.in/recruitment-representation-on-question-papers/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:36.048Z"
+      "checkedAt": "2026-12-14T14:59:37.538Z"
     },
     "https://upsc.gov.in/archived-advertisements/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-13T13:59:40.076Z"
+      "checkedAt": "2026-12-14T14:59:41.492Z"
     },
     "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf": {
       "etag": "\"37ea8b-661dcb66f3f19\"",
       "lastModified": "Sat, 05 Dec 2026 06:00:41 GMT",
-      "checkedAt": "2026-12-13T13:48:54.443Z"
+      "checkedAt": "2026-12-14T14:48:46.269Z"
     },
     "https://sarkariresult.com.cm/bpsc-district-arts-culture-officer-2026/": {
       "etag": null,
       "lastModified": "Wed, 09 Dec 2026 11:55:52 GMT",
-      "checkedAt": "2026-12-13T13:49:23.439Z"
+      "checkedAt": "2026-12-14T14:49:31.143Z"
     },
     "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-h4xzt0.pdf": {
       "etag": "\"5db8-66209b8c89a69-gzip\"",
       "lastModified": "Mon, 07 Dec 2026 11:42:34 GMT",
-      "checkedAt": "2026-12-13T13:49:25.735Z"
+      "checkedAt": "2026-12-14T14:49:33.713Z"
     },
     "https://sarkariresult.com.cm/up-police-constable-2027/": {
       "etag": null,
       "lastModified": "Fri, 11 Dec 2026 13:58:41 GMT",
-      "checkedAt": "2026-12-13T13:47:36.023Z"
+      "checkedAt": "2026-12-14T14:47:13.333Z"
     },
     "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf": {
       "etag": "\"a643f8747688dd1:0\"",
       "lastModified": "Thu, 10 Dec 2026 07:17:04 GMT",
-      "checkedAt": "2026-12-13T13:47:39.595Z"
+      "checkedAt": "2026-12-14T14:47:16.918Z"
     },
     "https://sarkariresult.com.cm/bpsc-exploration-excavation-officer-assistant-director-2026/": {
       "etag": null,
       "lastModified": "Fri, 11 Dec 2026 14:11:22 GMT",
-      "checkedAt": "2026-12-13T13:49:27.456Z"
+      "checkedAt": "2026-12-14T14:49:35.169Z"
     },
     "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf": {
       "etag": "\"61b0-66209cf1efa59-gzip\"",
       "lastModified": "Mon, 07 Dec 2026 11:48:49 GMT",
-      "checkedAt": "2026-12-13T13:49:28.985Z"
+      "checkedAt": "2026-12-14T14:49:36.653Z"
     },
     "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf": {
       "etag": "\"6b1cee73-d582\"",
       "lastModified": "Sat, 12 Dec 2026 06:49:23 GMT",
-      "checkedAt": "2026-12-13T13:48:38.086Z"
+      "checkedAt": "2026-12-14T14:48:40.358Z"
+    },
+    "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/": {
+      "etag": null,
+      "lastModified": "Mon, 14 Dec 2026 14:47:22 GMT",
+      "checkedAt": "2026-12-14T14:47:23.002Z"
     }
   },
   "candidates": {
@@ -2422,10 +2427,10 @@
       "source": "uppsc"
     },
     "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx": {
-      "hash": "635e82b694daa3b48a4a7949699eccaeccd82ff7801ea20639d3a9e1ec887162",
+      "hash": "f14d3bf114244a4ca37e401c793c5106eedd103c2a78def03602421ec0d8c185",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:43.247Z",
+      "seenAt": "2026-12-14T14:59:44.632Z",
       "source": "uppsc",
       "row": {
         "postName": null,
@@ -2530,8 +2535,8 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-10-29",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 42
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 43
     },
     "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO": {
       "hash": "73a0c5ce3ebf76bc2733519c7a0104cb1944ab471a6202cbb5f53a464fd2ce4a",
@@ -6560,10 +6565,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/up-anganwadi-bharti-2026/": {
-      "hash": "0fa190facf666cf468b3e75e776361a37dd0c65056fea3e733537dbf3eb95fb0",
+      "hash": "571cdf1101aca90521fc52184eb1bec747fc8a41cd304b1c235cab9e114a08aa",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:48:54.468Z",
+      "seenAt": "2026-12-14T14:48:46.287Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UP Anganwadi Bharti Online Form 2026 (Updated)",
@@ -9581,10 +9586,10 @@
       }
     },
     "https://sarkariresult.com.cm/upsssc-otr-2026/": {
-      "hash": "dd3caf1d851862703d67296a05d55585177f7bf8ffe839d37c8ec00a866f3e25",
+      "hash": "5a6744638cd76fb7507cea29ec19a1d6e49dc966681282f79f79a233022d00d4",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:50:56.840Z",
+      "seenAt": "2026-12-14T14:50:57.630Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UPSSSC OTR One Time Registration Online Form 2026",
@@ -9703,10 +9708,10 @@
       }
     },
     "https://sarkariresult.com.cm/rssb-support-engineer-recruitment-2025/": {
-      "hash": "c9654191ee4689890c73510f330b9a73f4dd8d03eeef2bf7cf1da39ba9d2ef91",
+      "hash": "b5c08d9d8d0be4b628cbab2b22913a1fd9bb84d5dd10453973ad0877577b439b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:51:33.322Z",
+      "seenAt": "2026-12-14T14:51:34.435Z",
       "source": "sarkariresult",
       "row": {
         "postName": "RSSB Support Engineer Online Form 2025 (1050 Posts)",
@@ -9829,10 +9834,10 @@
       }
     },
     "https://sarkariresult.com.cm/up-police-100000-new-bharti-2026/": {
-      "hash": "f91cc3828464f5b4c9d70a31884cb6875cebb6eb006c30a1639f0ac994ad12cb",
+      "hash": "3c4271f497995239e59e18b5da686f2c8dd74575141d3a95e907f921eb8735c6",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:51:34.885Z",
+      "seenAt": "2026-12-14T14:51:36.181Z",
       "source": "sarkariresult",
       "row": {
         "postName": "यूपी पुलिस में होगी 1 लाख नई भर्तियां, छात्रों को मिलेगा मौका",
@@ -9942,10 +9947,10 @@
       "emitCount": 7
     },
     "https://sarkariresult.com.cm/mp-anganwadi-recruitment-2025/": {
-      "hash": "cdd3d839560c84a2d722677aee17d00658ada3ddaef9b8faa801d8f772ab7cf9",
+      "hash": "21507dd341069d9e9a1b994b5cf3f35bc9eb90c4ac71a7c265d26744ffa6c57c",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:51:36.061Z",
+      "seenAt": "2026-12-14T14:51:36.775Z",
       "source": "sarkariresult",
       "row": {
         "postName": "MP Anganwadi Online Form 2025",
@@ -10069,10 +10074,10 @@
       }
     },
     "https://sarkariresult.com.cm/bihar-shs-ayush-medical-officer-recruitment-2025-start/": {
-      "hash": "fa28d653f703a43c15367c0792c3a81602b09747778fd2cf96aa2b71d36658ab",
+      "hash": "90e0444d4e07a229164ff37c4ab5e6928b1310821b908435dc2350686980a2f3",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:51:44.841Z",
+      "seenAt": "2026-12-14T14:51:46.367Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Bihar SHS Ayush Medical Officer Online Form 2025",
@@ -10189,10 +10194,10 @@
       }
     },
     "https://sarkariresult.com.cm/mp-high-court-mphc-class-iv-recruitment-2025-start/": {
-      "hash": "5fdba523c26394a9d48f4aa2836d2ccbc02833928544d1cb7ec97113c801dff8",
+      "hash": "fede05102d8cfb14ff3ba15ed34a86941e839ef29a11d145866a08838415e2e0",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:51:46.349Z",
+      "seenAt": "2026-12-14T14:51:47.705Z",
       "source": "sarkariresult",
       "row": {
         "postName": "MP High Court Class IV Online Form 2025 – Start",
@@ -10314,10 +10319,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/bssc-laboratory-assistant-recruitment-2025/": {
-      "hash": "69186bb9807b1e163c6a9c3ca04348c17eb8a1755d2719d55dc4e2881e840664",
+      "hash": "8d9005d019df7196ba2e0659975b587c954d86968732a452c9bba933fc35f3f9",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:52:17.468Z",
+      "seenAt": "2026-12-14T14:52:20.415Z",
       "source": "sarkariresult",
       "row": {
         "postName": "BSSC Laboratory Assistant Online Form 2025",
@@ -10435,10 +10440,10 @@
       }
     },
     "https://sarkariresult.com.cm/csir-iitr-junior-stenographer-recruitment-2025/": {
-      "hash": "0fecac941c2f8ca5a6db71aa6803cc6aacb22747ba5d6f38a45015a848efa0e8",
+      "hash": "9c00af4830ec20924aa0cf3c428afdd50f456799b34c912b4d85196ee38a2ef2",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:52:21.774Z",
+      "seenAt": "2026-12-14T14:52:24.800Z",
       "source": "sarkariresult",
       "row": {
         "postName": "CSIR IITR Junior Stenographer Online Form 2025",
@@ -10566,10 +10571,10 @@
       }
     },
     "https://sarkariresult.com.cm/army-102-tes-54-recruitment-2025/": {
-      "hash": "ca4c8d141c52021c75f85375a6644d371230e26e23aa3012ca844a7e8d4878fa",
+      "hash": "2c334f1cb341d034994c5c7a3faf8f65dbd8640dedad62353768b443eb4f669c",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:52:42.559Z",
+      "seenAt": "2026-12-14T14:52:45.763Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Army 10+2 TES 54 Online Form 2025 – Start",
@@ -10679,10 +10684,10 @@
       }
     },
     "https://sarkariresult.com.cm/uppsc-various-post-direct-recruitment-2025/": {
-      "hash": "25a31fef2c110966f234e7b78ebf5eb28b1f9bebabd974823377483928ffb936",
+      "hash": "efd1d498ad6b31ac4d8bd5f010b0b7aca4f8bd36fcc0bb01ec621fba6ea4c513",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:52:43.300Z",
+      "seenAt": "2026-12-14T14:52:46.630Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UPPSC Various Post Direct Online Form 2025",
@@ -10805,10 +10810,10 @@
       }
     },
     "https://sarkariresult.com.cm/csir-nbri-lucknow-various-post-recruitment-2025/": {
-      "hash": "c8fbf96714de3fd3706fc8556c1d53ec9996794e10c937b905f828c40e50a8a1",
+      "hash": "4a413954cf83d1bdaa22185d905e017f272338b41a151daba634b3c818a66aa6",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:52:45.268Z",
+      "seenAt": "2026-12-14T14:52:48.517Z",
       "source": "sarkariresult",
       "row": {
         "postName": "CSIR NBRI Lucknow Various Post Online Form 2025",
@@ -10938,10 +10943,10 @@
       }
     },
     "https://sarkariresult.com.cm/kgmu-nursing-officer-recruitment-2025-start/": {
-      "hash": "bab52c8ba7c0a75c5d16bdaec3942ee21ab821b1902e41b6516a255acec3a3bd",
+      "hash": "d5363ca62cbbb8908aa35df97564a64f1122ff3a6ec359fbc955d7bba6cec941",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:52:50.732Z",
+      "seenAt": "2026-12-14T14:52:53.949Z",
       "source": "sarkariresult",
       "row": {
         "postName": "KGMU Nursing Officer Online Form 2025 – Start",
@@ -11070,10 +11075,10 @@
       }
     },
     "https://sarkariresult.com.cm/uiic-apprentice-recruitment-2025/": {
-      "hash": "261b03b3bf54de344d85b02b39a6aab8a47e25a0fc4c7deb24fda3bd38338a67",
+      "hash": "ec4b0ceee1513bccc5e2bd784539f7d67d4b61ba36039184832e341f332a8b6f",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:00.816Z",
+      "seenAt": "2026-12-14T14:53:04.016Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UIIC Apprentice Online Form 2025",
@@ -11201,10 +11206,10 @@
       }
     },
     "https://sarkariresult.com.cm/bhu-junior-clerk-recruitment-2025-date-extend/": {
-      "hash": "48de9bbcf8f779d79d740661a5c95fd8a2643c90ae2944c9c36654e9e9cdbcf9",
+      "hash": "f44f0e79f392bba54a2e95c45866799e5bc674ee2f5c727fd5fadebf94e0fc12",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:03.280Z",
+      "seenAt": "2026-12-14T14:53:06.577Z",
       "source": "sarkariresult",
       "row": {
         "postName": "BHU Junior Clerk Online Form 2025 – Date Extend",
@@ -11331,10 +11336,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/allahabad-university-teaching-recruitment-2025/": {
-      "hash": "3954b8a0a81ab6fb7d5ee941f8360c0e60191d5b32bc03691669d52d6da2c58c",
+      "hash": "55560b2bdefbb4c803fdc309a4f406ecffec686f0e169d2b5d13045db66097a9",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:05.264Z",
+      "seenAt": "2026-12-14T14:53:08.525Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Allahabad University Teaching Online Form 2025",
@@ -11464,10 +11469,10 @@
       }
     },
     "https://sarkariresult.com.cm/uksssc-assistant-accountant-and-other-post-recruitment-2025/": {
-      "hash": "257676d42f354ad0bbe52871205cbc69b939a9c2137fe237fc462cc698b09865",
+      "hash": "b259d675967b735899c5d4b134114cb5f9a979dd67310f5b633fad7a9d38e499",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:07.261Z",
+      "seenAt": "2026-12-14T14:53:10.512Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UKSSSC Assistant Accountant and Other Post Online Form 2025",
@@ -11715,10 +11720,10 @@
       }
     },
     "https://sarkariresult.com.cm/mppsc-food-safety-officer-fso-recruitment-2025/": {
-      "hash": "2049fe0c30b3d63bc1319fc2875137b83559b7273f990a197ad4f5a9f1cf0e70",
+      "hash": "45028f992c11242ab4537bc8e06c5a921ca69f6504609935bf6bb735761bd95b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:45.051Z",
+      "seenAt": "2026-12-14T14:53:48.252Z",
       "source": "sarkariresult",
       "row": {
         "postName": "MPPSC Food Safety Officer FSO Online Form 2025",
@@ -11845,10 +11850,10 @@
       }
     },
     "https://sarkariresult.com.cm/up-police-jail-warder-recruitment-2025/": {
-      "hash": "82a17c0eec6b8f311ce06a453e7c4f4a57b7f9957095ee22af63f96863b28313",
+      "hash": "9446815fec3a38df6bfd20de3718e799e0ecf85f009c20a4850b9b1da7eccc4a",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:46.573Z",
+      "seenAt": "2026-12-14T14:53:49.869Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UP Police Jail Warder Online Form 2025",
@@ -11975,10 +11980,10 @@
       }
     },
     "https://sarkariresult.com.cm/ncrtc-various-post-vacancy-cancelled-notice-2025/": {
-      "hash": "49c782420b59edef2944bb910857504529d5e72ca5857d76f2225616d0252039",
+      "hash": "8d4eb2787eb9c9a807d4feba9de927a47c9615ce892f260c21dd9734d446e8a6",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:47.743Z",
+      "seenAt": "2026-12-14T14:53:50.965Z",
       "source": "sarkariresult",
       "row": {
         "postName": "NCRTC Various Post Vacancy Cancelled Notice 2025",
@@ -12102,10 +12107,10 @@
       }
     },
     "https://sarkariresult.com.cm/uppsc-various-post-recruitment-2025/": {
-      "hash": "444ab15f31fafefbf03b4e27d6788159400047b15eae7bc763d965bc69d972fb",
+      "hash": "9d8f022d703f5b20bf2447dcdf3d08b29ebbbf0190cdd1505f985609777c584b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:49.744Z",
+      "seenAt": "2026-12-14T14:53:52.976Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UPPSC Various Post Online Form 2025",
@@ -12227,10 +12232,10 @@
       }
     },
     "https://sarkariresult.com.cm/allahabad-high-court-research-associates-recruitment-2025-start/": {
-      "hash": "7abc705025a1ecfdecd7082348d9ba425f67683cec0b2f624c065701bab322af",
+      "hash": "4ee3fb81bec1e844e2f7335a83882154b479244b3760deb7e5f6582fdd4fea6e",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:51.722Z",
+      "seenAt": "2026-12-14T14:53:54.849Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Allahabad High Court Research Associates Online Form 2025 – Start",
@@ -12361,10 +12366,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/rail-wheel-factory-rwf-apprentices-online-form-2025/": {
-      "hash": "feaaed7e490370694e9e2a895f9e02a3790e31085ad801181312d4f892e3a873",
+      "hash": "25a46e98965d3853e3d6887d19bdf42c26a67776591bd9624b9584d282bbded6",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:53.730Z",
+      "seenAt": "2026-12-14T14:53:56.976Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Rail Wheel Factory RWF Apprentices Online Form 2025",
@@ -12483,10 +12488,10 @@
       }
     },
     "https://sarkariresult.com.cm/upsc-assistant-professor-online-form-2025/": {
-      "hash": "61ea870b9b0fe74d37243bb9161832daedb1639597b72102f9823e388b668563",
+      "hash": "9118f91acca070898973af8629340b589180f39e7a69cacd7660ed305d8def13",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:55.749Z",
+      "seenAt": "2026-12-14T14:53:58.984Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UPSC Assistant Professor Online Form 2025",
@@ -12613,10 +12618,10 @@
       }
     },
     "https://sarkariresult.com.cm/union-bank-of-india-apprentice-recruitment-2025-date-extend/": {
-      "hash": "b008a1762740a08d71cb2466bf651d2400a8a685131bfa17be8b76291251c9b0",
+      "hash": "d188da4ec37dc7a4d38caeb137178274145653aae5fe979bf0ff3adea9c97ccd",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:57.731Z",
+      "seenAt": "2026-12-14T14:54:00.997Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Union Bank of India Apprentice Online Form 2025 – Date Extend",
@@ -12771,10 +12776,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/madhya-pradesh-mppsc-assistant-professor-recruitment-2025/": {
-      "hash": "46511bff090fc2a1fcdc23e5275cf4a116e2e4d7244635764fd4717ea9719967",
+      "hash": "943c11e531ddde2bcfc7c512e4b4630c687b6afaad40f552c9ffc57b576a9b0d",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:53:59.744Z",
+      "seenAt": "2026-12-14T14:54:02.977Z",
       "source": "sarkariresult",
       "row": {
         "postName": "MPPSC Assistant Professor Online Form 2025",
@@ -12902,10 +12907,10 @@
       }
     },
     "https://sarkariresult.com.cm/indian-overseas-bank-iob-apprentice-recruitment-2025/": {
-      "hash": "6d78c2ae99ca1731ef05bd160b52d8bb619999d518a253012a76e6955d6cf3b8",
+      "hash": "63b21de85d3acf58fe9f86fb6a35bc8240fa1ed6dea28d3c4ab71de676db5cbf",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:01.757Z",
+      "seenAt": "2026-12-14T14:54:04.991Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Indian Overseas Bank IOB Apprentice Online Form 2025",
@@ -13034,10 +13039,10 @@
       }
     },
     "https://sarkariresult.com.cm/iffco-apprentice-recruitment-2025-2/": {
-      "hash": "15d1e7318e9c500ea51b547221eaa2069893074d0df3ca2da8a20fb272063fb0",
+      "hash": "36e8951c5d003feba6478f7a6dec6cf71186f4a90176f3e2f8076318f4f88876",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:03.731Z",
+      "seenAt": "2026-12-14T14:54:06.981Z",
       "source": "sarkariresult",
       "row": {
         "postName": "IFFCO Apprentice Online Form 2025",
@@ -13170,10 +13175,10 @@
       "emitCount": 7
     },
     "https://sarkariresult.com.cm/secl-apprentice-recruitment-2025/": {
-      "hash": "47afad73d1b2b2679c23b1692f8465ebdbbd5f93b3f79be28c4f84635538a79a",
+      "hash": "39ddaa016a9ca39eb801f9731c7c28d578c77c8d39ec5071b3808bdd2b3518a5",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:05.737Z",
+      "seenAt": "2026-12-14T14:54:08.967Z",
       "source": "sarkariresult",
       "row": {
         "postName": "SECL Apprentice Online Form 2025",
@@ -13304,10 +13309,10 @@
       }
     },
     "https://sarkariresult.com.cm/indian-army-ncc-special-entry-scheme-58th-course-recruitment-2025/": {
-      "hash": "fd325d6ed8711ecdd8eb6b75f2eba2a13124b674ff9238d9c8f3493d6be188fd",
+      "hash": "e745b8f9406492fc66a5259ea47f5c20ef9ccf6a13f09da1a00e05c0c2f497de",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:07.729Z",
+      "seenAt": "2026-12-14T14:54:10.990Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Indian Army NCC Special Entry Scheme 58th Course Online Form 2025",
@@ -13431,10 +13436,10 @@
       }
     },
     "https://sarkariresult.com.cm/mp-rojgar-panjiyan-online-form-2025/": {
-      "hash": "32889fd3e0c62c6131df2c07de3a51c2908a2b8a87b6f681ff70a42818265966",
+      "hash": "afea798b84028cc767a52dee9f0911fd603d0ba6d523f58aaaef5405ce87471f",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:09.724Z",
+      "seenAt": "2026-12-14T14:54:12.972Z",
       "source": "sarkariresult",
       "row": {
         "postName": "MP Rojgar Panjiyan Online Form 2025",
@@ -13544,10 +13549,10 @@
       "emitCount": 7
     },
     "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-recruitment-2025/": {
-      "hash": "23f91e901e03e1e10e32b5dcebc5e52112a2cc6f9db1ea3850d0a28f10cb211f",
+      "hash": "dbf7fb534e035b332e03fb1bed2fae6938d355d38fdb8336020961ee6874e18d",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:11.769Z",
+      "seenAt": "2026-12-14T14:54:14.988Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Indian Navy SSC Officer January Online Form 2025",
@@ -13660,10 +13665,10 @@
       }
     },
     "https://sarkariresult.com.cm/ntpc-assistant-executive-recruitment-2025/": {
-      "hash": "d5c12c50d2df5ac80a7ae3f43eeec4afa416afc32136b78ba6a0190393f0100c",
+      "hash": "b78200eff19dbe84656152dc71dba0941dea959b1bf50b2b8940a8697542c312",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:13.741Z",
+      "seenAt": "2026-12-14T14:54:16.965Z",
       "source": "sarkariresult",
       "row": {
         "postName": "NTPC Assistant Executive Online Form 2025",
@@ -13790,10 +13795,10 @@
       "emitCount": 7
     },
     "https://sarkariresult.com.cm/up-aganwadi-recruitment-2024-apply-now/": {
-      "hash": "9042939d81319c63be3a8432a97202b8e627b274a51c2522fb908bb05009ca72",
+      "hash": "6bb876f2640e9e1279460d025dbc17028a1bcb2da2863da9de180f76d0b2e907",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:19.268Z",
+      "seenAt": "2026-12-14T14:54:22.496Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UP Anganwadi Online Form 2024",
@@ -13903,10 +13908,10 @@
       }
     },
     "https://sarkariresult.com.cm/csir-iict-junior-secretariat-assistant-recruitment-2025/": {
-      "hash": "795dbdd12bd9117473ea383a4ed0f1b72e58ee21171be32e536a82df1377bf50",
+      "hash": "386457b45f7a0c90f673a1e2cea05b2fbfafac0d5dd82f8591ce154f66392649",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:21.832Z",
+      "seenAt": "2026-12-14T14:54:25.866Z",
       "source": "sarkariresult",
       "row": {
         "postName": "CSIR IICT Junior Secretariat Assistant Online Form 2025",
@@ -14040,10 +14045,10 @@
       }
     },
     "https://sarkariresult.com.cm/iocl-apprentice-recruitment-2025/": {
-      "hash": "b633ff32587186337059627dbffffdc2d3d969ccfc8c9a7b839026afc5e46531",
+      "hash": "dceca2690911058f6d5cbf465b7737372152ef4edb6aa00ef3bd6dde77675f80",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:54:23.743Z",
+      "seenAt": "2026-12-14T14:54:27.012Z",
       "source": "sarkariresult",
       "row": {
         "postName": "IOCL Apprentice Online Form 2025",
@@ -14166,10 +14171,10 @@
       }
     },
     "https://sarkariresult.com.cm/indian-air-force-airmen-group-y-recruitment-2025/": {
-      "hash": "5c7972729a2d794e42fc4c22bdfbd0e065fb53d99ec6c2479bf32dfcf9b9a7dd",
+      "hash": "8972b6530cf5136b888587df0fda3ab9afc002fb206d66370393cb9bf141140d",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:01.537Z",
+      "seenAt": "2026-12-14T14:55:04.742Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Indian Air Force Airmen Group-Y Online Form 2025",
@@ -14275,10 +14280,10 @@
       }
     },
     "https://sarkariresult.com.cm/railway-rrc-ner-gorakhpur-apprentice-recruitment-2025/": {
-      "hash": "b816d88ae644fcc2c96c97030fb84c5687f8774136ea4cd9f2c5b3bafa40a860",
+      "hash": "3f9dd5815a17efb17d0924631eb42f9ca5b88db4d34a600513eb969e9bdbf216",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:03.060Z",
+      "seenAt": "2026-12-14T14:55:06.477Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Railway RRC NER Gorakhpur Apprentice Online Form 2025",
@@ -14402,10 +14407,10 @@
       }
     },
     "https://sarkariresult.com.cm/mpesb-group-4-recruitment-2025/": {
-      "hash": "69f33a251ad86de6cd97eda9b28816bdbd0e7979623636bc698ab02f1a4bce87",
+      "hash": "ef6cf9a0c1a769d593daeed7ea0ec5e6f4873f290b8d215d901911dab6354185",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:04.230Z",
+      "seenAt": "2026-12-14T14:55:07.504Z",
       "source": "sarkariresult",
       "row": {
         "postName": "MPESB Group 4 Online Form 2025",
@@ -14534,10 +14539,10 @@
       }
     },
     "https://sarkariresult.com.cm/bombay-high-court-clerk-recruitment-2025/": {
-      "hash": "c20f7cff02cd44fb4eacaeacfbd5f2886cdf237d6aa43f6930b9a8fbc56009a7",
+      "hash": "99f15a18fabe23eee37edb6aa58b9190ffd693346fa127fd6d4c51de743cbaf3",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:06.234Z",
+      "seenAt": "2026-12-14T14:55:09.493Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Bombay High Court Clerk Online Form 2025",
@@ -14670,10 +14675,10 @@
       }
     },
     "https://sarkariresult.com.cm/bhel-engineer-trainee-and-supervisor-trainee-recruitment-2025/": {
-      "hash": "1d80e7d81aa7141ecb59711aa95859a17aedc494457d3b907d40f4c1606efba2",
+      "hash": "59f9755811835057fb00de7de42c975cb211022870186bf6d184cbacd2787990",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:08.219Z",
+      "seenAt": "2026-12-14T14:55:11.503Z",
       "source": "sarkariresult",
       "row": {
         "postName": "BHEL Engineer Trainee and Supervisor Trainee Online Form 2025",
@@ -14806,10 +14811,10 @@
       }
     },
     "https://sarkariresult.com.cm/mazagon-dock-mdl-graduate-diploma-apprentice-recruitment-2025/": {
-      "hash": "6ae9d42647257075d9af6479133e8efb9fd19228afbd9ac814c2924dcb1e5bd4",
+      "hash": "9177f7fb8adfbb3079c6982eda4fa888337aadf18a4b1fb6c5c6edca5945adad",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:14.136Z",
+      "seenAt": "2026-12-14T14:55:17.597Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Mazagon Dock MDL Graduate/ Diploma Apprentice Online Form 2025",
@@ -14922,10 +14927,10 @@
       }
     },
     "https://sarkariresult.com.cm/ksssci-non-teaching-online-form-2024-apply-now/": {
-      "hash": "2f1e6ac7f8743ec584ad9f724f1fe5acd754f47caaffb45bb4ced66488acd7c8",
+      "hash": "b9de69a2327285845ff3ff3adbed244f25a341576cf5317524a3b4d2520b7763",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:16.609Z",
+      "seenAt": "2026-12-14T14:55:21.346Z",
       "source": "sarkariresult",
       "row": {
         "postName": "KSSSCI Non-Teaching Online Form 2025",
@@ -15835,10 +15840,10 @@
       }
     },
     "https://sarkariresult.com.cm/indian-army-ssc-tech-online-form-2025-start/": {
-      "hash": "8a3ebc43ccee6ae5003398016ae774172a3aa43c71bfdb905ae7d25c609c5554",
+      "hash": "a0815dfdccaa342b2fdb5a2b0b24e1065dcf2d08a4f187314f68c59de482c2a1",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:22.104Z",
+      "seenAt": "2026-12-14T14:55:25.602Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Indian Army SSC Tech Online Form 2025 – Start",
@@ -16305,10 +16310,10 @@
       }
     },
     "https://sarkariresult.com.cm/hdfc-bank-po-recruitment-2025/": {
-      "hash": "3599955bf51ccbf7d85ebdcf582c15042950024c47476880af9078b6626c08e9",
+      "hash": "8bda14558c50400ef2263192b72afd87bb9c805cec2be039a98177c80b6ee351",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:55:25.341Z",
+      "seenAt": "2026-12-14T14:55:28.236Z",
       "source": "sarkariresult",
       "row": {
         "postName": "HDFC Bank PO Online Form 2025 – Start",
@@ -16420,10 +16425,10 @@
       "emitCount": 2
     },
     "https://sarkariresult.com.cm/telangana-high-court-recruitment-2025/": {
-      "hash": "0019f48b0ad44bacfd6015e6f8625253477d5aa5af82eca4f100ad1072f2f866",
+      "hash": "c0369c7449f0c1a89ecd6c7eba2b0207af03a87a61d3344c6461757a0dcaaa89",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:02.328Z",
+      "seenAt": "2026-12-14T14:56:05.827Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Telangana High Court Online Form 2025",
@@ -16548,13 +16553,13 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/": {
-      "hash": "dcac4ee59fced4c2fbe56897aea12232e587a2eb63782abdf4f5dba2f6a9667f",
+      "hash": "a3517ca736add0b4cb7914190038b7810efa4a3f009d7858030ccb7054dd8356",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:48:33.224Z",
+      "seenAt": "2026-12-14T14:47:12.169Z",
       "source": "sarkariresult",
       "row": {
-        "postName": "Assam Rifles Technical / Tradesman Online Form 2026",
+        "postName": "Assam Rifles Technical / Tradesman Online Form 2026 – Last Date Today",
         "organization": "Organization to verify",
         "category": "STATE_GOVT",
         "listingSection": "AUTO",
@@ -16577,7 +16582,7 @@
       },
       "fields": {
         "postName": {
-          "value": "Assam Rifles Technical / Tradesman Online Form 2026",
+          "value": "Assam Rifles Technical / Tradesman Online Form 2026 – Last Date Today",
           "confidence": "high"
         },
         "advertisementNo": {
@@ -16659,8 +16664,8 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-09-29",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 37
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 38
     },
     "https://sarkariresult.com.cm/canara-bank-apprentice-2026/": {
       "hash": "60aca6e18e89fd65525573a3a703b6ea20d42cd8fffc558b19f9a0ce7b330ab4",
@@ -17044,10 +17049,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/central-bank-of-india-so-online-form-2025/": {
-      "hash": "dae6436aea34c40a4cb1f7d6c7866ce86c1a8bf93726f3bb5241ac91ed46dfe3",
+      "hash": "2d86c0d68ee3bc6daaa5b4e122324b6a3fd3a247cce7801ffd3f6f20d3727c2a",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:04.201Z",
+      "seenAt": "2026-12-14T14:56:07.489Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Central Bank of India SO Online Form 2025",
@@ -17185,10 +17190,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/csir-crri-scientist-online-form-2024/": {
-      "hash": "436af35d09299ab5098aefbf3df62c32addc8bd7821062f1c55effac76957445",
+      "hash": "114371cecbb8e6b79286aaf63f197b2f5e55b913a3e8599175a12293d3e00262",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:04.748Z",
+      "seenAt": "2026-12-14T14:56:08.559Z",
       "source": "sarkariresult",
       "row": {
         "postName": "CSIR CRRI Scientist Online Form 2024 – Start",
@@ -17327,10 +17332,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/rsmssb-paramedical-staff-online-form-2025/": {
-      "hash": "cf92c3307ad1b86b1fe9082dbb850f40724209416a154af1d60396b1d4dadfcf",
+      "hash": "b0182bb35eece0d4312e8ffbbc49aec95fbbb983cc2726d7065a05e9f562ccbb",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:07.035Z",
+      "seenAt": "2026-12-14T14:56:10.602Z",
       "source": "sarkariresult",
       "row": {
         "postName": "RSMSSB Paramedical Staff Online Form 2025",
@@ -17468,10 +17473,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025-online-form/": {
-      "hash": "84d1778c418d3b34f17c595cad8ba0a4e6397b851e4978386b5ddc3d0a48202a",
+      "hash": "a2360bc3c7cca3359e69107214dd2aaf3c4671b60c5b3518ab68162d45dbed29",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:09.042Z",
+      "seenAt": "2026-12-14T14:56:12.553Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Indian Navy 10+2 -B.Tech Cadet Entry July 2025 Online Form",
@@ -17587,10 +17592,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/mahatransco-various-post-recruitment-2024/": {
-      "hash": "b87aba02ef02ef0e2a6028985f99ad615e9dff437702dd55dc9ecf8819454848",
+      "hash": "0c0382ed96942f5a917da0ef32b5d5b2dffed33bce635ad64f5b9e82939b5956",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:11.024Z",
+      "seenAt": "2026-12-14T14:56:14.565Z",
       "source": "sarkariresult",
       "row": {
         "postName": "MAHATRANSCO Various Post Online Form 2024",
@@ -18729,10 +18734,10 @@
       "emitCount": 6
     },
     "https://sarkariresult.com.cm/railway-rrc-nwr-apprentice-recruitment-2024/": {
-      "hash": "7639e34ae5037b09caa81ae1f05f5e4c86f29254bbfc9e440de23998fd9ae40c",
+      "hash": "075abaa35ddaeaa5863435017248d02889bd58d5ccea9f4846d5ca7ae60fcec9",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:16.587Z",
+      "seenAt": "2026-12-14T14:56:20.088Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Railway RRC NWR Apprentice Online Form 2024 – Last Date Today",
@@ -18863,10 +18868,10 @@
       "emitCount": 6
     },
     "https://sarkariresult.com.cm/national-bank-ncbl-clerk-recruitment-2024/": {
-      "hash": "9a0facc8041644d98648925c8a9ff0bdb4d904c2bd77f9134820f9ac5109b4de",
+      "hash": "970df1359a891afd31bc10b07595a79532fa09f91425f1d3c1aca6b3aedcb6e1",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:19.804Z",
+      "seenAt": "2026-12-14T14:56:22.541Z",
       "source": "sarkariresult",
       "row": {
         "postName": "National Co-Operative Bank (NCBL) Clerk Online Form 2024",
@@ -18980,10 +18985,10 @@
       "emitCount": 6
     },
     "https://sarkariresult.com.cm/cuh-haryana-non-teaching-online-form-2024/": {
-      "hash": "dc1cae7bc0ae3a9b9141c402efe89140a16288fa87de772eef7c0215d294981c",
+      "hash": "a6d2e24cafa8731c56851c48ca0823c98eb3da6a99b25dffc83b02d98716d2cd",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:20.999Z",
+      "seenAt": "2026-12-14T14:56:24.558Z",
       "source": "sarkariresult",
       "row": {
         "postName": "CUH Haryana Non Teaching Online Form 2024",
@@ -19123,10 +19128,10 @@
       "emitCount": 6
     },
     "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/": {
-      "hash": "9da8e03bb46230902d024f975db792b451a4635eaf0a8247238ad8ea0b712bf9",
+      "hash": "42699a67db7f58ef69e69bab8d17ff522512f90308ea5d1cf437cee948eb9721",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:56:58.815Z",
+      "seenAt": "2026-12-14T14:57:02.311Z",
       "source": "sarkariresult",
       "row": {
         "postName": "CGPSC State Service Exam SSE Pre Online Form 2024 – Start",
@@ -19728,10 +19733,10 @@
       "emitCount": 4
     },
     "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/": {
-      "hash": "4ffa5dc3bdc719ddbce84f11e91d9e76579024f7492c49e6f8d70124e9aa0bec",
+      "hash": "66e6c1b4a12daab56976d46f1e344349e09a30e3d6e76947ac9ba5520bccf816",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:57:00.344Z",
+      "seenAt": "2026-12-14T14:57:04.018Z",
       "source": "sarkariresult",
       "row": {
         "postName": "HP High Court Shimla Various Post Online Form 2024",
@@ -19858,10 +19863,10 @@
       "emitCount": 4
     },
     "https://sarkariresult.com.cm/central-bank-of-india-specialist-officer-so-recruitment-2024/": {
-      "hash": "68db4f2e69f72521019abbff60f307d5eae40ae0e85e0bad94e9653931082c47",
+      "hash": "737618113819f70b450d845b0ae43a6cfe47971cc52e5c857a3acb756164569b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:57:01.526Z",
+      "seenAt": "2026-12-14T14:57:04.658Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Central Bank of India Specialist Officer (SO) Online Form 2024",
@@ -20257,10 +20262,10 @@
       "emitCount": 31
     },
     "https://sarkariresult.com.cm/rajasthan-safai-karamchari-recruitment-2024/": {
-      "hash": "22eb843d6b3dd712e2f1ebbfb8ef25f76445ea30ee6dec13c983af6e0ea45fca",
+      "hash": "26dbdda834e8f37577cbfbd76a4ce30b2c29844f6478538c8fb641648d74e0c0",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:57:39.297Z",
+      "seenAt": "2026-12-14T14:57:42.795Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Rajasthan Safai Karamchari Online Form 2024",
@@ -20383,8 +20388,8 @@
         "officialFetch": "RETRY"
       },
       "firstEmittedOn": "2026-10-12",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 20
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 21
     },
     "https://sarkariresult.com.cm/upsssc-junior-engineer-je-mechanical-2026/": {
       "hash": "7e9eed3dfea748161036f201bef1424b4c77bf9bbe6dee04c3da4701b3811892",
@@ -23585,10 +23590,10 @@
       "emitCount": 22
     },
     "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025/": {
-      "hash": "c15f93faf66d980cd816ae19031456daffb68e00aa67c6924b611858c7fcb4c8",
+      "hash": "2eb05ec757bb380e1584b4a086912caec38c89bf592e333f2123e53e2b51140a",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:57:40.861Z",
+      "seenAt": "2026-12-14T14:57:44.442Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Indian Navy 10+2 -B.Tech Cadet Entry July 2025 Online Form",
@@ -23694,14 +23699,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-11-02",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 12
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 13
     },
     "https://sarkariresult.com.cm/afcat-01-2027-nov26/": {
-      "hash": "e377f870752099949f5f080d97195e405f5ef294d7a0a646f6cee5d0028f8d01",
+      "hash": "f0b41784e1064e4db6581a2b819394c8b7a3fd81c0d789647ec7953e13496309",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:15.050Z",
+      "seenAt": "2026-12-14T14:47:32.979Z",
       "source": "sarkariresult",
       "row": {
         "postName": "AFCAT 01/2027 Batch Online Form",
@@ -23808,8 +23813,8 @@
         "officialFetch": "RETRY"
       },
       "firstEmittedOn": "2026-11-03",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 38
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 39
     },
     "https://sarkariresult.com.cm/ongc-apprentice-2026/": {
       "hash": "2171de22ed88bf41364119ae9fa961adb5db6f6dd59fa60e6b969291058bd8b3",
@@ -25590,10 +25595,10 @@
       "emitCount": 32
     },
     "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/": {
-      "hash": "58d73e91b82fde605c7a6d1ea4055b64c35f994fcab7990556f603a19ece4f40",
+      "hash": "7d0c4b41f410ba2453d83b40ca04db59cd481a7728a15493e66d47bf536c4472",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:48:38.115Z",
+      "seenAt": "2026-12-14T14:48:40.386Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Exim Bank Management Trainee, Manager Online Form 2026 – Date Extend",
@@ -25722,8 +25727,8 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-11-14",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 28
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 29
     },
     "https://sarkariresult.com.cm/upsc-13-2026-various-posts-2026/": {
       "hash": "19e3a2632f340630e8e2bb91bfdbdbd00a7fe4e904e2660b96b448c74365981c",
@@ -25853,10 +25858,10 @@
       }
     },
     "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/": {
-      "hash": "244c8ac31b762c612eb28573c6057b129c7efc1f7b89e6157fd9756972530e58",
+      "hash": "7cce1194e5ba45bcab951be514d3a7a389e492eb164415b12684a25a49eea7d5",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:50:18.359Z",
+      "seenAt": "2026-12-14T14:48:36.078Z",
       "source": "sarkariresult",
       "row": {
         "postName": "ASRB ICAR Technical Assistant Online Form 2026",
@@ -25976,14 +25981,14 @@
         "officialFetch": "RETRY"
       },
       "firstEmittedOn": "2026-11-17",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 25
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 26
     },
     "https://bpsc.bihar.gov.in/hi/advertisement-2/": {
-      "hash": "f7a57586f05600f347d26ab75c6f712fd9f34c22b4c7bbf386c0361e5e5bb2e0",
+      "hash": "fb06ce6fd17622e294c18627fef1426a91fafd1ab7838c3506a20cc2229ce3b9",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:44.851Z",
+      "seenAt": "2026-12-14T14:59:46.588Z",
       "source": "bpsc",
       "row": {
         "postName": "हिन्दी",
@@ -26085,14 +26090,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-11-17",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 26
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 27
     },
     "https://bpsc.bihar.gov.in/tender-notices/": {
-      "hash": "a222d85dc4397c8b3c976420d181a9f4216fd3ebc623ddf7a93847644f4d44e8",
+      "hash": "c89a66bc9b5c5b9c1bf6046b2e4a12354bc2cd55b8013a38b7281ad475212ee7",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:45.573Z",
+      "seenAt": "2026-12-14T14:59:47.115Z",
       "source": "bpsc",
       "row": {
         "postName": "Tenders Notices",
@@ -26194,14 +26199,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-11-17",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 26
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 27
     },
     "https://sarkariresult.com.cm/uksssc-police-constable-2026/": {
-      "hash": "5d6a69d0cd0cff9f5bc0daff116cec6021da915f7131162062e32206ce01939d",
+      "hash": "d6ac1efaf10dd9c8d60f4c1460f2f49fa70aeed8a2fd93675535e1210e0e7f57",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:20.869Z",
+      "seenAt": "2026-12-14T14:49:28.448Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UKSSSC Constable Various Post Online Form 2026",
@@ -26327,14 +26332,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-11-18",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 24
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 25
     },
     "https://sarkariresult.com.cm/rssb-junior-engineer-2026/": {
-      "hash": "1a2976c23c5c551728c3fce59e176675f735710d4a8a09203e3cdc3f607823cf",
+      "hash": "7376c87da7f3685021b03a62f80b49b09b8fa61741d70e61f7a6711289a8d798",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:50:54.839Z",
+      "seenAt": "2026-12-14T14:50:55.951Z",
       "source": "sarkariresult",
       "row": {
         "postName": "RSSB Junior Engineer Online Form 2026 – Re-Open",
@@ -26455,14 +26460,14 @@
         "officialFetch": "RETRY"
       },
       "firstEmittedOn": "2026-11-18",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 24
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 25
     },
     "https://sarkariresult.com.cm/uptet-2027-feb-exam/": {
-      "hash": "566e1de46dbc830cd1023929b95a893e8fd102a713494884b920cb30423280de",
+      "hash": "7d046588d09dbaa791cf226cdacc6ab8c8fc7cb29ff3f2af7822d99a85448825",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:48:31.804Z",
+      "seenAt": "2026-12-14T14:48:17.123Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UPTET Exam 2027 Online Form",
@@ -26588,8 +26593,8 @@
         "officialFetch": "RETRY"
       },
       "firstEmittedOn": "2026-11-19",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 23
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 24
     },
     "https://sarkariresult.com.cm/haryana-htet-online-form-2026/": {
       "hash": "8299498f37883a972623615f7f8fd2fae1482a206beb0d3cdb0beff907a2e454",
@@ -26724,10 +26729,10 @@
       "emitCount": 9
     },
     "https://sarkariresult.com.cm/uppsc-civil-judge-pcs-j-2026/": {
-      "hash": "2ea386d83e82ac286e69a4e0d5b9bf0aac58b8cce3303a75b364bc145a8ea945",
+      "hash": "ecd25bf48f3e35536cba754ba350aa079c7a0aa7d482f09c6b7416035f166512",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:50:10.508Z",
+      "seenAt": "2026-12-14T14:50:18.517Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UPPSC Civil Judge PCS J Online Form 2026",
@@ -26849,8 +26854,8 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-11-20",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 22
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 23
     },
     "https://sarkariresult.com.cm/sidbi-bank-grade-a-b-2026/": {
       "hash": "88fa626eb6baf85c39391b834731e6386d4decfbba719ffff606aa8bfe928d07",
@@ -27134,10 +27139,10 @@
       "emitCount": 18
     },
     "https://sarkariresult.com.cm/upsc-nda-na-i-2027/": {
-      "hash": "b7e88120bd291740745bf45e8572a7406575829c782d834a8476d4e8f056b6ea",
+      "hash": "a6dd271baf225be2be8d065b819f6fb5d35711fd6b1f59f583dcf4fdc6db09bd",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:31.456Z",
+      "seenAt": "2026-12-14T14:49:39.223Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UPSC NDA / NA-I Online Form 2027",
@@ -27258,14 +27263,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-11-24",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 18
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 19
     },
     "https://sarkariresult.com.cm/upsc-cds-i-2027/": {
-      "hash": "bd17610ce2132e24d5ecf22dea0921447545bf3f7677dac4b101bf563b9ce51e",
+      "hash": "40d68d5d95fa8f1a555634ad8164c4922312a77c2299078b0bf1425dde323b6f",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:33.454Z",
+      "seenAt": "2026-12-14T14:49:41.144Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UPSC CDS-I Online Form 2027",
@@ -27394,14 +27399,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-11-26",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 16
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 17
     },
     "https://sarkariresult.com.cm/coconut-development-various-post-2026/": {
-      "hash": "40566f735c60da30f03f97f33db1ba7b056e0fef3c74716d4e270915895fffc8",
+      "hash": "4bc62f95f1742b5c70efaac8bd79f683bdecfe7aaff5fc02cf35d9352c39ae1b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:50:07.234Z",
+      "seenAt": "2026-12-14T14:50:15.743Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Coconut Development Board Various Post Online Form 2026",
@@ -27521,14 +27526,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-11-26",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 16
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 17
     },
     "https://sarkariresult.com.cm/gail-senior-engineer-officer-posts-recruitment-2024/": {
-      "hash": "1a9de88b429523968f57b6ec74e76bdb88f6d3b28b882fa9f7510dfe64f9c356",
+      "hash": "b64111cd55d98b467588c47211d6c6d8b592aa420280d62ea78c9aa4d155a295",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:57:41.989Z",
+      "seenAt": "2026-12-14T14:57:45.593Z",
       "source": "sarkariresult",
       "row": {
         "postName": "GAIL Senior Engineer & Officer Posts Online Form 2024",
@@ -27668,14 +27673,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-11-26",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 7
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 8
     },
     "https://sarkariresult.com.cm/haryana-htet-online-form-2024/": {
-      "hash": "faf2d1eb4c9ccf635f6ef4f2009b10ff3b6d4bdecb953127433a90aa3bb0e2d6",
+      "hash": "aea937d922685a6a6bfc953e0487d8049603e8fcbbc169427762ccae552be966",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:57:47.938Z",
+      "seenAt": "2026-12-14T14:57:51.548Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Haryana HTET Online Form 2024",
@@ -27787,8 +27792,8 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-11-26",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 7
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 8
     },
     "https://sarkariresult.com.cm/reet-recruitment-2024/": {
       "hash": "07112f7b1b294f76cde40558980d1ba031df052e223be86ffad0918da975287c",
@@ -28046,10 +28051,10 @@
       "emitCount": 5
     },
     "https://sarkariresult.com.cm/bpsc-aedo-nov26/": {
-      "hash": "161e62036fad0189666d77b890c7342a01a0c0a1d8b99c71d69ca38a20204f54",
+      "hash": "d9d4185c0f1940c0c5dc39356c2a759bb16e096fe11eb9a07dd5f05bc32da6ae",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:48.721Z",
+      "seenAt": "2026-12-14T14:49:57.042Z",
       "source": "sarkariresult",
       "row": {
         "postName": "BPSC AEDO Online Form 2026",
@@ -28157,8 +28162,8 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-11-27",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 15
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 16
     },
     "https://sarkariresult.com.cm/ecil-graduates-diploma-apprentices-2026/": {
       "hash": "fc2c48ca852f8e8d2818b20e300540a471a876e9b0220ed62f5874652945c6f2",
@@ -28425,10 +28430,10 @@
       "emitCount": 4
     },
     "https://sarkariresult.com.cm/bpsc-agriculture-various-post-2026/": {
-      "hash": "81d8948f0979412a7a2dbc369c83be6b49b409a05e65974a3242faa6cc55d0c9",
+      "hash": "ca9323683ad113fff3ddc6d2443a8dc4f1cfe2d551024f2ff9b4f2ddd00dfa96",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:50:02.996Z",
+      "seenAt": "2026-12-14T14:50:11.470Z",
       "source": "sarkariresult",
       "row": {
         "postName": "BPSC Agriculture Various Post Online Form 2026",
@@ -28537,8 +28542,8 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-11-28",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 14
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 15
     },
     "https://sarkariresult.com.cm/bihar-shsb-cho-recruitment-2024/": {
       "hash": "33fab99312c2b0019dbb7f4f9e0ce9a85f12a7b4ec9f84ee60d7cd6b9dd56768",
@@ -28670,10 +28675,10 @@
       "emitCount": 1
     },
     "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/": {
-      "hash": "36bf318b6aff46f831f3b4efb4bb0946b1bd37c5be36defd41ce655d4a719f72",
+      "hash": "50d3aec73f81f0fa0d14a5df7dcb6d2b4705e5b2f463e3c1e162dbb3086b6482",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:47:53.788Z",
+      "seenAt": "2026-12-14T14:47:38.981Z",
       "source": "sarkariresult",
       "row": {
         "postName": "RBI Bank Officer Grade-A Online Form 2026",
@@ -28801,14 +28806,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-01",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 11
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 12
     },
     "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027/": {
-      "hash": "c5b42051643dedbe03038137160f3ad3d99a446ffd59d20c203b3aa2f78387c0",
+      "hash": "8d90d93b793a3cc752cca6ed46bb2114bef89a5bfa2565d2845019334ee8ff18",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:48:48.406Z",
+      "seenAt": "2026-12-14T14:48:26.117Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UP Polytechnic JEECUP 2027 Online Form",
@@ -28934,14 +28939,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-01",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 11
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 12
     },
     "https://sarkariresult.com.cm/bseb-deled-2027/": {
-      "hash": "374f5c942f28b510c1e83a43e8fdf1b0993c03a720e354e1eb6d85e2936d67f9",
+      "hash": "ce53ab32b453bf623a04ca10e5c24ce97148c3d69a25ad9d9929db719c42197d",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:48:40.422Z",
+      "seenAt": "2026-12-14T14:48:17.794Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Bihar BSEB DElEd 2027 Online Form",
@@ -29073,14 +29078,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-12-01",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 11
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 12
     },
     "https://sarkariresult.com.cm/bpsc-ageqd-2026/": {
-      "hash": "965107002c14c65147f32961b6c00f4f107fb9dbed65431767340e75fedf157f",
+      "hash": "265e5902966b3ca092e0ed064f3857daab0c16634a1d2ac0951a5843ffe664b4",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:51.068Z",
+      "seenAt": "2026-12-14T14:49:59.350Z",
       "source": "sarkariresult",
       "row": {
         "postName": "BPSC AGEQD Online Form 2026",
@@ -29188,14 +29193,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-01",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 11
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 12
     },
     "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/": {
-      "hash": "7d3e6a795de900654f5263ee0a445e15f6aad139ebfeb04c6f5add7c5a27c431",
+      "hash": "08733a6edcc2ed6ffe72bd4081f775bf01f5b9bc2a6db5362708c6f7ea4ba089",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:53.440Z",
+      "seenAt": "2026-12-14T14:50:01.810Z",
       "source": "sarkariresult",
       "row": {
         "postName": "SBI SCO Rajbhasha Adhikari Online Form 2026",
@@ -29328,14 +29333,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-12-01",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 11
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 12
     },
     "https://sarkariresult.com.cm/uksssc-draughtsman-other-post-2026/": {
-      "hash": "daa093f6de762c02f94a2729d861fb7115e9d784e287491c69070938b3affd0e",
+      "hash": "70061c33a527dcfecaa309d4949fc2222aa915acf1b0b20d6201b7641a8303f7",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:57.156Z",
+      "seenAt": "2026-12-14T14:50:05.523Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UKSSSC Draughtsman & Other Post Online Form 2026",
@@ -29461,14 +29466,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-01",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 11
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 12
     },
     "https://sarkariresult.com.cm/pspcl-lineman-apprentice-2026/": {
-      "hash": "b6e97967067d287fbd7bd74f8c5eda0bbe61bf5e7e5c139d68c73552740fb08d",
+      "hash": "1e4ac4b09fe57108f1a14d41a43c5cd07347b0f65ecede7865fa5927cb090d58",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:43.435Z",
+      "seenAt": "2026-12-14T14:49:51.156Z",
       "source": "sarkariresult",
       "row": {
         "postName": "PSPCL Lineman Apprentice Online Form 2026",
@@ -29591,14 +29596,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-12-01",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 11
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 12
     },
     "https://sarkariresult.com.cm/uksssc-si-other-post-2026/": {
-      "hash": "d3fd0fd3f2e1017015932eedd0e292bda79cc1229db2601eefccefa255c6a412",
+      "hash": "05911cddddc4f97533e7b7397940b5732a845b4e870d7e946b02ffb54882d09a",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:05.299Z",
+      "seenAt": "2026-12-14T14:49:22.848Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UKSSSC SI & Other Post Online Form 2026",
@@ -29724,14 +29729,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-01",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 11
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 12
     },
     "https://sarkariresult.com.cm/ccl-apprentice-2026/": {
-      "hash": "fbb9d46a61460d3138ef9a7bf35df031bd8f3542ad89a5133d4edf5f85661bce",
+      "hash": "a2461408b4b7a4e2349ab26b61bbe326728030e25dc98ba94abd5559a3c9d55f",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:41.454Z",
+      "seenAt": "2026-12-14T14:49:49.231Z",
       "source": "sarkariresult",
       "row": {
         "postName": "CCL Central Coalfields Apprentice Online Form 2026",
@@ -29861,14 +29866,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-12-04",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 9
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 10
     },
     "https://sarkariresult.com.cm/up-police-si-2027/": {
-      "hash": "3725215454063623fa8ccec979e614c4a09b57d9b4c9820d62a0c9cb4fcabb46",
+      "hash": "51f6d6a7973f0691c31865e66b9c8d2e40415ce7438fe7250328513aad169593",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:47:43.675Z",
+      "seenAt": "2026-12-14T14:47:20.994Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UP Police SI Online Form 2026 (1668 Posts)",
@@ -29989,14 +29994,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-05",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 8
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 9
     },
     "https://sarkariresult.com.cm/nscl-national-seeds-2026/": {
-      "hash": "412e3d53129592e8b58214ecf48cde628eedd73636d312f1b75ac36559352093",
+      "hash": "aa99760cf389059787feb906b6834dfea4fcc5e1b2a40623e304dade192fc106",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:02.734Z",
+      "seenAt": "2026-12-14T14:49:20.381Z",
       "source": "sarkariresult",
       "row": {
         "postName": "National Seeds NSCL Various Post Online Form 2026",
@@ -30122,14 +30127,14 @@
         "officialFetch": "RETRY"
       },
       "firstEmittedOn": "2026-12-05",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 8
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 9
     },
     "https://sarkariresult.com.cm/iocl-panipath-refinary-apprentice-2026/": {
-      "hash": "c2c1f22ae7b15d76e250fdbf170706381921663918324c14aa49ae848a29a508",
+      "hash": "ef2a7b1e5832dc4af37abb6233d1dea86229b5718f1908658374406f613c223e",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:39.707Z",
+      "seenAt": "2026-12-14T14:49:47.226Z",
       "source": "sarkariresult",
       "row": {
         "postName": "IOCL Panipath Refinary Apprentice Online Form 2026",
@@ -30235,14 +30240,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-06",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 7
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 8
     },
     "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/": {
-      "hash": "87d44a8e8abb3125f97a56f9caf8312e9b5f3e408115ccdc20e27c511ad3eac0",
+      "hash": "a245817148d632f864f6cee558e0ad4274b52fabf49b325e05a618a9ab9feaa9",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:17.357Z",
+      "seenAt": "2026-12-14T14:49:25.132Z",
       "source": "sarkariresult",
       "row": {
         "postName": "Indian Coast Guard AC 01/2028 Batch Online Form",
@@ -30366,14 +30371,14 @@
         "officialFetch": "NOT_FOUND"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 5
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 6
     },
     "https://upsc.gov.in/advertisements/": {
-      "hash": "14426c2ae2eb73da095caac762fb2c8828c685ae60e97c756de66c4d32c62610",
+      "hash": "3dbb55ebbb6a7eed2b668efe0f478fd04dbc7b8898fde284b1b1079255e12659",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:08.450Z",
+      "seenAt": "2026-12-14T14:58:09.496Z",
       "source": "upsc",
       "row": {
         "postName": "Advertisements",
@@ -30476,14 +30481,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/applicants-list/": {
-      "hash": "d9cda2e8ac192be10af24f66d0ef11c63519915e99824bcf2dac6025ae8d346f",
+      "hash": "5a53f81887709fa7ec223e8b9cff18afc4ffa025acc3fbdbcccc6c27ae8e5623",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:11.991Z",
+      "seenAt": "2026-12-14T14:58:13.489Z",
       "source": "upsc",
       "row": {
         "postName": "Applicants' List",
@@ -30586,14 +30591,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/notices/": {
-      "hash": "ce47daec1d2fb7922d148a0d2961ec47a25d182f8b8ec1d162bb3b7f49107754",
+      "hash": "06cfe54266b67ecd25b43d90eb769280b41e0c9929a28ab0c20132387a8e5bd5",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:15.830Z",
+      "seenAt": "2026-12-14T14:58:17.554Z",
       "source": "upsc",
       "row": {
         "postName": "Notices",
@@ -30696,14 +30701,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/corrigendum/": {
-      "hash": "dbddc27190e27c0bc1ab4d2ddd535b0593f3c12e4e19a33485e4411c8d7d31d8",
+      "hash": "5497cd655a2c524170752e7306a55d00286f50da405374d21944724c5a2c8aaf",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:19.937Z",
+      "seenAt": "2026-12-14T14:58:21.566Z",
       "source": "upsc",
       "row": {
         "postName": "Corrigendum",
@@ -30806,14 +30811,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/scrutiny/": {
-      "hash": "fd21fc6de52f9a4d436a45ef02a151b9c84ddb899cebfd98efbfeed421bc0f83",
+      "hash": "98a73d97a22a0b85275aa62e7719d413eaac1f4f2341c16bb9cb10028973b6de",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:24.065Z",
+      "seenAt": "2026-12-14T14:58:26.349Z",
       "source": "upsc",
       "row": {
         "postName": "Scrutiny",
@@ -30916,14 +30921,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/interview-schedules/": {
-      "hash": "ea20756d442ed8e4058a0ba1ee10279c6d8657f28780b8c782d9819cabf5b19f",
+      "hash": "98736731f7cd4581b57c67648ad1a1ed9dffad00c116d790831d885f7ad2db03",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:28.334Z",
+      "seenAt": "2026-12-14T14:58:29.877Z",
       "source": "upsc",
       "row": {
         "postName": "Interview Schedules",
@@ -31026,14 +31031,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/results/": {
-      "hash": "7be90780a71bfcf18b9439502fde6443b8053f3fae24543c787166334ef854f3",
+      "hash": "cb751dc74a13ad4f6a0e89f9d4f086c90607cffb4104704f356779fc2dd1d462",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:31.946Z",
+      "seenAt": "2026-12-14T14:58:33.551Z",
       "source": "upsc",
       "row": {
         "postName": "Results",
@@ -31136,14 +31141,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list/": {
-      "hash": "d6b191595ce72687b58ef3d815f9920fdc23247703cf82c686cf0438f7c786ec",
+      "hash": "83a9269fb4821726c8747f5b297c1cf4eb1f4c37e3abf51b86b809f60ac596d9",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:36.074Z",
+      "seenAt": "2026-12-14T14:58:37.460Z",
       "source": "upsc",
       "row": {
         "postName": "Applicants' List",
@@ -31179,8 +31184,8 @@
         "totalPosts": {
           "value": null,
           "confidence": "low",
-          "withheld": 2,
-          "reason": "withheld \"2\" — counted from an unlabelled \"N posts\" phrase, with nothing naming it a total"
+          "withheld": 5,
+          "reason": "withheld \"5\" — counted from an unlabelled \"N posts\" phrase, with nothing naming it a total"
         },
         "applicationStartDate": {
           "value": null,
@@ -31248,10 +31253,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/notices/": {
-      "hash": "0c221e59a5487c6ae904b82dff9086be36cabe60fadd460f16edfc8c773158ff",
+      "hash": "6d3653bab67bad0cfa8598301804a936a7834b4326175ad27c435e64b43b84a9",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:39.945Z",
+      "seenAt": "2026-12-14T14:58:41.501Z",
       "source": "upsc",
       "row": {
         "postName": "Notices",
@@ -31356,10 +31361,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/corrigendum/": {
-      "hash": "c3eda43a0fe9199f0aaaa67d69de389abe8b147b908bd3b87d1244bc9797c592",
+      "hash": "ea2bf8533a9c254def0b0b2f3e188956441ac23414c790b0f489233140be70c7",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:43.986Z",
+      "seenAt": "2026-12-14T14:58:45.527Z",
       "source": "upsc",
       "row": {
         "postName": "Corrigendum",
@@ -31463,10 +31468,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny/": {
-      "hash": "6b41c00ebb3d89986fc59fb222cedb8551a72d522df74770609681c684853e82",
+      "hash": "71e60d6f2d3ef317bf7409f13d0d22ba8dd47b5b53d2dba4c108ef54eb742370",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:47.982Z",
+      "seenAt": "2026-12-14T14:58:49.519Z",
       "source": "upsc",
       "row": {
         "postName": "Scrutiny",
@@ -31502,8 +31507,8 @@
         "totalPosts": {
           "value": null,
           "confidence": "low",
-          "withheld": 3,
-          "reason": "withheld \"3\" — counted from an unlabelled \"N posts\" phrase, with nothing naming it a total"
+          "withheld": 5,
+          "reason": "withheld \"5\" — counted from an unlabelled \"N posts\" phrase, with nothing naming it a total"
         },
         "applicationStartDate": {
           "value": null,
@@ -31571,10 +31576,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/interview-schedules/": {
-      "hash": "a8d8d1b8a33b2ac77c49b853954a27548c3c9d56bdefea14f55dd76de67a420a",
+      "hash": "e881c42555fce190d489418e8581010912e9da41be4875817dd5dff2c9d0e8cc",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:52.202Z",
+      "seenAt": "2026-12-14T14:58:53.863Z",
       "source": "upsc",
       "row": {
         "postName": "Interview Schedules",
@@ -31678,10 +31683,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results/": {
-      "hash": "6ec5febee739d4e39742c8fd9977b05326c2da1505b957699634e6571a70fb2a",
+      "hash": "03935a2ee56d09e22f301a7dcb45a295e1706de230570764ce28261ad57104f6",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:56.225Z",
+      "seenAt": "2026-12-14T14:58:57.604Z",
       "source": "upsc",
       "row": {
         "postName": "Results",
@@ -31786,10 +31791,10 @@
       }
     },
     "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/": {
-      "hash": "900b599163869ba16369d66d46e36fbaf60f492c65256f46019b145ee8c14286",
+      "hash": "db88bb211656852e58a4632a08b8fdce2d420c993d02d1d8618dcbf97a3537d1",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:58:59.936Z",
+      "seenAt": "2026-12-14T14:59:01.545Z",
       "source": "upsc",
       "row": {
         "postName": "Recruitment Cases kept on hold on account of Pending Litigations",
@@ -31892,14 +31897,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/": {
-      "hash": "e474567b3d9361b4909edaed670f42f89e2ef737f1ddb04f69cd8d6fbe6fb10a",
+      "hash": "4263b7d994c22877e36770393b17589211e5d8e9b03e4103cd7bdca61fefd587",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:03.857Z",
+      "seenAt": "2026-12-14T14:59:05.494Z",
       "source": "upsc",
       "row": {
         "postName": "Schedule for Recruitment Tests and Interviews",
@@ -32002,14 +32007,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/recruitment-tests/notice/": {
-      "hash": "054cce1e4b51f516ea147ecc2c1f38b3c8bdef9ae9017490d17033b7b7ceab7d",
+      "hash": "dfc7441994d8a59966c82f89c22c41af3324b1d4995aef5f0dcdcab2cb45335b",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:08.040Z",
+      "seenAt": "2026-12-14T14:59:09.456Z",
       "source": "upsc",
       "row": {
         "postName": "Notice",
@@ -32113,14 +32118,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/recruitment-tests/results/": {
-      "hash": "1216a933111de10f134e08f77a235efc07705efba954f22f7aa85dca694784c0",
+      "hash": "a3304a2d560c0aaacd7bfaa138918138b6a291a145013e364b0d1c444d357ac5",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:11.952Z",
+      "seenAt": "2026-12-14T14:59:13.934Z",
       "source": "upsc",
       "row": {
         "postName": "Results",
@@ -32225,10 +32230,10 @@
       }
     },
     "https://upsc.gov.in/recruitment-tests/cut-off-marks/": {
-      "hash": "eef5a53bc4455707beef8e92d1a65d6dfd87040a92f5ba44c2665b8eb9d7c420",
+      "hash": "ac1b0cb0b449c1c95ec686a4a147aee3748afdbdf15669fcbd7955ae04b90c09",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:16.538Z",
+      "seenAt": "2026-12-14T14:59:17.577Z",
       "source": "upsc",
       "row": {
         "postName": "Cut-off Marks",
@@ -32331,14 +32336,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/recruitment-tests/result-details/": {
-      "hash": "6e68f4776f3315eabaf05f899dd6d48545f2ae440fe7fcf8e1cc8822cb6f4695",
+      "hash": "336c64f5bd056c3f643e99fcc54034b7fbdb2b9addab81da06030c9aa56f8dd0",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:19.943Z",
+      "seenAt": "2026-12-14T14:59:21.665Z",
       "source": "upsc",
       "row": {
         "postName": "Result Details",
@@ -32442,14 +32447,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/recruitment-tests/answer-keys/": {
-      "hash": "190981ca9c90cb6a2191c0e5112c4cb906be7083e3a01151e6bac987332acba0",
+      "hash": "5c37dd65542e6e219361f0879e53ae1bebab8f3f670d8845f65b066eda17072f",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:24.034Z",
+      "seenAt": "2026-12-14T14:59:25.508Z",
       "source": "upsc",
       "row": {
         "postName": "Answer Keys",
@@ -32552,14 +32557,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/recruitment-tests/question-papers/": {
-      "hash": "6f3073bdaf074264353268f2932fbc2075cad1c72c6a2ba3aea97beb253e8e48",
+      "hash": "42a0df2cdcb068ea1cb5ad1449263ac064f5df8e22c5e7e9a375f8c83f8fc8ab",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:27.988Z",
+      "seenAt": "2026-12-14T14:59:29.503Z",
       "source": "upsc",
       "row": {
         "postName": "Question Papers",
@@ -32663,14 +32668,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/recruitment-tests/provisional-answer-key/": {
-      "hash": "c9193411e20a656936e17df2d9a96a539d8d2f641e038f349874339a2add3951",
+      "hash": "f29a0b80e4f5b615b89bf3253b2764750dd213e15ca9f789bd6d37dec76e168c",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:31.980Z",
+      "seenAt": "2026-12-14T14:59:33.640Z",
       "source": "upsc",
       "row": {
         "postName": "Provisional Answer Key",
@@ -32773,14 +32778,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/recruitment-representation-on-question-papers/": {
-      "hash": "c62f684d4d74f570cfeafe5cfbbda34d28a960834afe56cdc0ed64ecdb0a3833",
+      "hash": "0562c538266ee06e7bed76a0b9bd612fc039ec92d70282841dfb4b2224c39dea",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:36.054Z",
+      "seenAt": "2026-12-14T14:59:37.544Z",
       "source": "upsc",
       "row": {
         "postName": "Recruitment Representation on Question Papers",
@@ -32883,14 +32888,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://upsc.gov.in/archived-advertisements/": {
-      "hash": "2c7f8b67163e10e05d0b91fcf9000d6a69082ba94295b33b34aa8e1bae9e160d",
+      "hash": "65655491c6d31143de4b72542cfda874f254e769fd20fdd5e403471d7b9f5f8f",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:59:40.083Z",
+      "seenAt": "2026-12-14T14:59:41.498Z",
       "source": "upsc",
       "row": {
         "postName": "Archives arrow_right_alt",
@@ -32992,14 +32997,14 @@
         "verificationStatus": "PENDING_MANUAL"
       },
       "firstEmittedOn": "2026-12-08",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 6
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 7
     },
     "https://sarkariresult.com.cm/bpsc-district-arts-culture-officer-2026/": {
-      "hash": "0d96d7c7864ee3fde9ce81ad685d9483897c5d61053e0db89b5b5f9e43bdb65c",
+      "hash": "257bd905012c6f11db8dd4f110a84e26239db487b9ec8da50fdd5649b8292ccf",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:25.985Z",
+      "seenAt": "2026-12-14T14:49:33.988Z",
       "source": "sarkariresult",
       "row": {
         "postName": "BPSC District Arts & Culture Officer Online Form 2026",
@@ -33107,14 +33112,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-09",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 4
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 5
     },
     "https://sarkariresult.com.cm/up-police-constable-2027/": {
-      "hash": "38bd08305717f778310defb0e40a228b54a0b603aa53232885c06ea370aee879",
+      "hash": "6c03656cd649da1c5ddbe97de090e303987d98be052ad14682230865c484dff6",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:47:39.654Z",
+      "seenAt": "2026-12-14T14:47:16.940Z",
       "source": "sarkariresult",
       "row": {
         "postName": "UP Police Constable Online Form 2026 (2954 Posts)",
@@ -33236,14 +33241,14 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-11",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 3
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 4
     },
     "https://sarkariresult.com.cm/bpsc-exploration-excavation-officer-assistant-director-2026/": {
-      "hash": "2204a60157808b6d1d74926d2b0bf8ef762f69746feb13d94fcfcea5b8b24d33",
+      "hash": "a329c1ed9b81531176ddfa1a0efa407f131a7b4668d26047d127611537e67247",
       "status": "processed",
       "extractorVersion": 4,
-      "seenAt": "2026-12-13T13:49:28.999Z",
+      "seenAt": "2026-12-14T14:49:36.668Z",
       "source": "sarkariresult",
       "row": {
         "postName": "BPSC Exploration & Excavation Officer/Assistant Director Online Form 2026",
@@ -33351,63 +33356,182 @@
         "officialFetch": "OK"
       },
       "firstEmittedOn": "2026-12-11",
-      "lastEmittedOn": "2026-12-13",
-      "emitCount": 3
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 4
+    },
+    "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/": {
+      "hash": "d586caa01a1ce6786416f5f32544a03739d01f6172c6890175d06b4c86b2a23e",
+      "status": "processed",
+      "extractorVersion": 4,
+      "seenAt": "2026-12-14T14:47:23.028Z",
+      "source": "sarkariresult",
+      "row": {
+        "postName": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
+        "organization": "Join Indian Navy (Nausena Bharti)",
+        "category": "DEFENCE",
+        "listingSection": "AUTO",
+        "state": null,
+        "advertisementNo": null,
+        "totalPosts": 60,
+        "applicationStartDate": "2026-12-18",
+        "lastDate": "2027-01-11",
+        "admitCardDate": null,
+        "examDate": null,
+        "resultDate": null,
+        "ageMin": null,
+        "ageMax": null,
+        "eligibility": null,
+        "selectionProcess": null,
+        "officialApplyLink": "https://www.joinindiannavy.gov.in/",
+        "notificationPdfUrl": null,
+        "syllabusLink": null,
+        "feeGENERAL": null
+      },
+      "fields": {
+        "postName": {
+          "value": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
+          "confidence": "high"
+        },
+        "advertisementNo": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no advertisement number label found"
+        },
+        "totalPosts": {
+          "value": 60,
+          "confidence": "medium"
+        },
+        "applicationStartDate": {
+          "value": "2026-12-18",
+          "confidence": "high",
+          "label": "Online Apply Start Date"
+        },
+        "lastDate": {
+          "value": "2027-01-11",
+          "confidence": "high",
+          "label": "Online Apply Last Date"
+        },
+        "admitCardDate": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled, in-range date found"
+        },
+        "examDate": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled, in-range date found"
+        },
+        "resultDate": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled, in-range date found"
+        },
+        "ageMin": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled age range found"
+        },
+        "ageMax": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no labelled age range found"
+        },
+        "eligibility": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no clearly labelled section found"
+        },
+        "selectionProcess": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no clearly labelled section found"
+        },
+        "officialApplyLink": {
+          "value": "https://www.joinindiannavy.gov.in/",
+          "confidence": "medium"
+        },
+        "syllabusLink": {
+          "value": null,
+          "confidence": "none",
+          "reason": "no syllabus link found"
+        },
+        "notificationPdfUrl": {
+          "value": null,
+          "confidence": "none",
+          "reason": "candidate page had no PDF link"
+        },
+        "feeGENERAL": {
+          "value": null,
+          "confidence": "low",
+          "withheld": 10,
+          "reason": "withheld \"10\" — a single unlabelled fee with no currency marker"
+        }
+      },
+      "metadata": {
+        "sourceType": "AGGREGATOR",
+        "verificationStatus": "PENDING_MANUAL",
+        "aggregatorUrl": "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/",
+        "officialSourceFound": true,
+        "officialFetch": "NOT_FOUND"
+      },
+      "firstEmittedOn": "2026-12-14",
+      "lastEmittedOn": "2026-12-14",
+      "emitCount": 1
     }
   },
   "zeroCandidateDays": 0,
-  "updatedAt": "2026-12-13T13:59:49.348Z",
+  "updatedAt": "2026-12-14T14:59:50.959Z",
   "sources": {
     "sarkariresult": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-13",
+      "lastOkOn": "2026-12-14",
       "firstFailedOn": null,
       "lastError": null
     },
     "ssc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-13",
+      "lastOkOn": "2026-12-14",
       "firstFailedOn": null,
       "lastError": null
     },
     "rrb": {
-      "consecutiveFailures": 75,
+      "consecutiveFailures": 76,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-29",
       "lastError": "fetch failed for https://rrbcdg.gov.in/robots.txt: Connect Timeout Error (attempted address: rrbcdg.gov.in:443, timeout: 10000ms)"
     },
     "upsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-13",
+      "lastOkOn": "2026-12-14",
       "firstFailedOn": null,
       "lastError": null
     },
     "uppsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-13",
+      "lastOkOn": "2026-12-14",
       "firstFailedOn": null,
       "lastError": null
     },
     "bpsc": {
       "consecutiveFailures": 0,
-      "lastOkOn": "2026-12-13",
+      "lastOkOn": "2026-12-14",
       "firstFailedOn": null,
       "lastError": null
     },
     "rpsc": {
-      "consecutiveFailures": 75,
+      "consecutiveFailures": 76,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-29",
       "lastError": "fetch failed for https://rpsc.rajasthan.gov.in/robots.txt: fetch failed"
     },
     "mppsc": {
-      "consecutiveFailures": 75,
+      "consecutiveFailures": 76,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-29",
       "lastError": "fetch failed for https://mppsc.mp.gov.in/robots.txt: Connect Timeout Error (attempted address: mppsc.mp.gov.in:443, timeout: 10000ms)"
     },
     "ukpsc": {
-      "consecutiveFailures": 75,
+      "consecutiveFailures": 76,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-29",
       "lastError": "fetch failed for https://psc.uk.gov.in/robots.txt: Connect Timeout Error (attempted address: psc.uk.gov.in:443, timeout: 10000ms)"
