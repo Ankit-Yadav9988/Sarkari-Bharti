@@ -4,7 +4,7 @@
     "https://sarkariresult.com.cm/latest-jobs/": {
       "etag": null,
       "lastModified": "Mon, 28 Sep 2026 10:34:38 GMT",
-      "checkedAt": "2026-12-30T08:44:55.330Z"
+      "checkedAt": "2026-12-30T23:31:20.153Z"
     },
     "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=50&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": {
       "etag": "W/\"1a82-7ZOK2XNmL4MGgJE4T/wtDwTbjuE\"",
@@ -14,17 +14,17 @@
     "https://uppsc.up.nic.in/": {
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-30T08:46:15.332Z"
+      "checkedAt": "2026-12-30T23:32:40.146Z"
     },
     "https://bpsc.bihar.gov.in/advertisement/": {
-      "etag": "\"136d6f3e12f86dc3357bfbb4d6fe284a\"",
-      "lastModified": "Wed, 30 Dec 2026 08:46:19 GMT",
-      "checkedAt": "2026-12-30T08:46:19.270Z"
+      "etag": "\"777be43c62887f27928721ac16c0a1e4\"",
+      "lastModified": "Wed, 30 Dec 2026 23:32:43 GMT",
+      "checkedAt": "2026-12-30T23:32:44.083Z"
     },
     "https://upsc.gov.in/recruitment/recruitment-advertisement": {
-      "etag": "\"17f6d07r0x21kbh\"",
+      "etag": "\"7j09acpkpk1kc3\"",
       "lastModified": null,
-      "checkedAt": "2026-12-30T08:46:12.340Z"
+      "checkedAt": "2026-12-30T23:32:36.746Z"
     }
   },
   "notices": {
@@ -572,10 +572,10 @@
       "type": "RESULT",
       "title": "Medical Education Department U.P. (Allopathy)/Assistant Professor Emergency Medicine, S-08/43",
       "source": "uppsc",
-      "seenAt": "2026-12-30T08:47:34.418Z",
+      "seenAt": "2026-12-30T23:33:59.247Z",
       "firstEmittedOn": "2026-11-13",
       "lastEmittedOn": "2026-12-30",
-      "emitCount": 15
+      "emitCount": 16
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdq8R3/HLrIFDx": {
       "type": "RESULT",
@@ -590,10 +590,10 @@
       "type": "RESULT",
       "title": "Marksheet",
       "source": "bpsc",
-      "seenAt": "2026-12-30T08:47:34.418Z",
+      "seenAt": "2026-12-30T23:33:59.247Z",
       "firstEmittedOn": "2026-11-16",
       "lastEmittedOn": "2026-12-30",
-      "emitCount": 74
+      "emitCount": 75
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdq1b9+dbHbD9+": {
       "type": "RESULT",
@@ -689,10 +689,10 @@
       "type": "RESULT",
       "title": "Result Details",
       "source": "upsc",
-      "seenAt": "2026-12-30T08:47:34.418Z",
+      "seenAt": "2026-12-30T23:33:59.247Z",
       "firstEmittedOn": "2026-12-09",
       "lastEmittedOn": "2026-12-30",
-      "emitCount": 37
+      "emitCount": 38
     },
     "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdU6CwtSiK9FV": {
       "type": "ADMIT_CARD",
@@ -779,10 +779,10 @@
       "type": "RESULT",
       "title": "Medical Education Department U.P. (Allopathy), Assistant Professor Anesthesiology, S-08/45",
       "source": "uppsc",
-      "seenAt": "2026-12-30T08:47:34.418Z",
+      "seenAt": "2026-12-30T23:33:59.247Z",
       "firstEmittedOn": "2026-12-24",
       "lastEmittedOn": "2026-12-30",
-      "emitCount": 12
+      "emitCount": 13
     }
   },
   "sources": {
@@ -793,13 +793,13 @@
       "lastError": null
     },
     "ssc": {
-      "consecutiveFailures": 26,
+      "consecutiveFailures": 27,
       "lastOkOn": "2026-12-17",
       "firstFailedOn": "2026-12-17",
       "lastError": "fetch failed for https://ssc.gov.in/robots.txt: Connect Timeout Error (attempted address: ssc.gov.in:443, timeout: 10000ms)"
     },
     "rrb": {
-      "consecutiveFailures": 175,
+      "consecutiveFailures": 176,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://rrbcdg.gov.in/robots.txt: Connect Timeout Error (attempted address: rrbcdg.gov.in:443, timeout: 10000ms)"
@@ -823,24 +823,24 @@
       "lastError": null
     },
     "rpsc": {
-      "consecutiveFailures": 175,
+      "consecutiveFailures": 176,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://rpsc.rajasthan.gov.in/robots.txt: fetch failed"
     },
     "mppsc": {
-      "consecutiveFailures": 175,
+      "consecutiveFailures": 176,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://mppsc.mp.gov.in/robots.txt: Connect Timeout Error (attempted address: mppsc.mp.gov.in:443, timeout: 10000ms)"
     },
     "ukpsc": {
-      "consecutiveFailures": 175,
+      "consecutiveFailures": 176,
       "lastOkOn": null,
       "firstFailedOn": "2026-09-28",
       "lastError": "fetch failed for https://psc.uk.gov.in/robots.txt: Connect Timeout Error (attempted address: psc.uk.gov.in:443, timeout: 10000ms)"
     }
   },
   "zeroCandidateDays": 0,
-  "updatedAt": "2026-12-30T08:47:34.418Z"
+  "updatedAt": "2026-12-30T23:33:59.247Z"
 }
